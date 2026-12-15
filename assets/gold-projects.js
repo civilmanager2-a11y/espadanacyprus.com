@@ -11,13 +11,6 @@
       images: ["assets/gold-projects/cyprus-1.webp", "assets/gold-projects/cyprus-2.webp"]
     },
     {
-      id: "caesar-projects",
-      name: "Caesar Projects",
-      description: "پورتفوی پروژه‌های Afik Group با مجموعه‌هایی مانند Caesar Bay، Caesar Beach، Caesar Blue، Caesar Breeze، Caesar Cliff و Caesar Resort.",
-      assets: ["رندر معماری", "فضاهای مجموعه", "تصاویر پروژه", "مجموعه‌های Caesar"],
-      images: ["assets/gold-projects/caesar-1.webp", "assets/gold-projects/caesar-2.webp"]
-    },
-    {
       id: "noyanlar-projects",
       name: "Noyanlar Projects",
       description: "مرور تصویری پروژه‌های Noyanlar بر پایه بسته مرجع ارائه‌شده؛ شامل پلان‌ها، مدارک عمومی، رندرهای سه‌بعدی، کاتالوگ، ویدئو و تصاویر پروژه.",

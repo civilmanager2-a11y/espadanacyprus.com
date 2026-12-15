@@ -122,12 +122,11 @@
   gap: clamp(14px, 2vw, 28px);
 }
 
-.gp-row-top {
+.gp-row-top,
+.gp-row-bottom {
   grid-template-columns: repeat(3, minmax(126px, 158px));
   padding-inline: 13%;
 }
-
-.gp-row-bottom { grid-template-columns: repeat(4, minmax(120px, 148px)); }
 
 .gp-bar {
   position: relative;
@@ -454,8 +453,7 @@ body.gp-modal-open { overflow: hidden; }
 
 @media (max-width: 980px) {
   .gold-projects { padding-inline: 14px; }
-  .gp-row-top { grid-template-columns: repeat(3, minmax(108px, 138px)); padding-inline: 10%; }
-  .gp-row-bottom { grid-template-columns: repeat(4, minmax(100px, 128px)); }
+  .gp-row-top, .gp-row-bottom { grid-template-columns: repeat(3, minmax(108px, 138px)); padding-inline: 10%; }
   .gp-bar { min-height: 197px; }
   .gp-engraving { inset: 44px 14px auto; min-height: 103px; font-size: .65rem; }
   .gp-dialog-shell { min-height: auto; grid-template-columns: 1fr; }
@@ -466,16 +464,15 @@ body.gp-modal-open { overflow: hidden; }
 
 @media (max-width: 670px) {
   .gp-frame { padding: 26px 14px; border-radius: 22px; }
-  .gp-row-top, .gp-row-bottom { grid-template-columns: repeat(2, minmax(118px, 146px)); padding-inline: 0; }
-  .gp-row-top .gp-bar:last-child { grid-column: 1 / -1; width: 146px; justify-self: center; }
+  .gp-bars { grid-template-columns: repeat(2, minmax(118px, 146px)); justify-content: center; }
+  .gp-row { display: contents; }
 }
 
 @media (max-width: 480px) {
   .gold-projects { padding: 78px 9px 54px; }
   .gp-heading > p { font-size: .8rem; }
   .gp-bars, .gp-row { gap: 9px; }
-  .gp-row-top, .gp-row-bottom { grid-template-columns: repeat(2, minmax(106px, 132px)); }
-  .gp-row-top .gp-bar:last-child { width: 132px; }
+  .gp-bars { grid-template-columns: repeat(2, minmax(106px, 132px)); }
   .gp-bar { min-height: 180px; }
   .gp-bar-body { inset: 2px; }
   .gp-bar-body::before { inset: 12px 11px 14px; }

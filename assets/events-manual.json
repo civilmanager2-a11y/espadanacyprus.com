@@ -1,0 +1,87 @@
+[
+ {
+  "id": "manual-lefkosa-new-year-2027",
+  "start": "2026-12-22",
+  "end": "2026-12-27",
+  "kind": "جشن سال نو",
+  "title": "سال نو در شهر",
+  "original": "Şehirde Yeni Yıl",
+  "venue": "محوطهٔ زهرا (Zahra)، پایین چتین‌کایا",
+  "city": "نیکوزیا",
+  "free": true,
+  "detail": "کنسرت، کارگاه هنری، برنامهٔ کودکان و نمایش برف. سه‌شنبه تا جمعه از ساعت ۱۶، شنبه و یکشنبه از ساعت ۱۱. کنسرت فکری کارایل: شنبه ساعت ۲۰.",
+  "source": "روزنامهٔ ینی‌دوزن",
+  "url": "https://www.yeniduzen.com/ltbden-lefkosaya-alti-gunluk-yeni-yil-soleni-202971h.htm"
+ },
+ {
+  "id": "manual-girne-new-year-market-2027",
+  "start": "2026-12-24",
+  "end": "2026-12-27",
+  "time": "10:00",
+  "kind": "بازار سال نو",
+  "title": "بازار سال نو در مرکز شهر",
+  "original": "Yeni Yıl Pazarı",
+  "venue": "میدان رمضان جمیل",
+  "city": "کیرنیا",
+  "detail": "هر روز تا ساعت ۲۰: موسیقی زنده، دی‌جی، رقص، گروه کر و غرفه‌ها. هدیهٔ بابانوئل به کودکان: شنبه و یکشنبه ساعت ۱۳:۳۰.",
+  "source": "روزنامهٔ ینی‌دوزن",
+  "url": "https://www.yeniduzen.com/girnede-yeni-yil-pazari-ve-carsi-indirim-soleni-hayat-buluyor-203027h.htm"
+ },
+ {
+  "id": "manual-concorde-tilbe",
+  "start": "2026-12-31",
+  "kind": "کنسرت",
+  "title": "کنسرت ییلدیز تیلبه",
+  "original": "Yıldız Tilbe",
+  "venue": "هتل کنکورد آریا",
+  "city": "کیرنیا",
+  "source": "هتل‌های کنکورد",
+  "url": "https://concordehotels.com/tr/oteller/concorde-aria-hotel/konserler"
+ },
+ {
+  "id": "manual-concorde-edis",
+  "start": "2027-01-02",
+  "kind": "کنسرت",
+  "title": "کنسرت ادیس",
+  "original": "Edis",
+  "venue": "هتل کنکورد آریا",
+  "city": "کیرنیا",
+  "source": "هتل‌های کنکورد",
+  "url": "https://concordehotels.com/tr/oteller/concorde-aria-hotel/konserler"
+ },
+ {
+  "id": "manual-concorde-sibel-can",
+  "start": "2026-12-31",
+  "kind": "کنسرت",
+  "title": "کنسرت سیبل جان",
+  "original": "Sibel Can",
+  "venue": "هتل کنکورد لاکچری، بافرا",
+  "city": "اسکله",
+  "source": "هتل‌های کنکورد",
+  "url": "https://concordehotels.com/tr/oteller/concorde-luxury-resort/konserler"
+ },
+ {
+  "id": "manual-concorde-ekin",
+  "start": "2026-12-31",
+  "kind": "کنسرت",
+  "title": "کنسرت اکین اوزونلار",
+  "original": "Ekin Uzunlar",
+  "venue": "هتل کنکورد تاور",
+  "city": "نیکوزیا",
+  "source": "هتل‌های کنکورد",
+  "url": "https://concordehotels.com/tr/oteller/concorde-tower-hotel/konserler"
+ },
+ {
+  "id": "manual-iskele-christmas-2026",
+  "start": "2026-12-25",
+  "time": "09:55",
+  "kind": "جشن کریسمس",
+  "title": "شنای کریسمس و کمک به بیماران سرطانی",
+  "original": "Geleneksel Noel Kutlaması",
+  "venue": "ساحل عمومی اسکله، جلوی بوفهٔ Babutsa",
+  "city": "اسکله",
+  "detail": "برنامهٔ شهرداری اسکله و انجمن کمک به بیماران سرطانی: موسیقی، شنا در دریا، نوشیدنی گرم و کیک. کمک پیشنهادی دست‌کم ۲۰۰ لیر است و به انجمن می‌رسد.",
+  "source": "روزنامهٔ گینیک",
+  "url": "https://giynikgazetesi.com/geleneksel-noel-kutlamasi-25-aralikta-iskele-halk-plajinda-yapiliyor/"
+ }
+]

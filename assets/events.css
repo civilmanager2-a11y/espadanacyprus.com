@@ -18,4 +18,8 @@
 .ev-filters button:focus-visible,.ev a:focus-visible{outline:2px solid #ffc857;outline-offset:3px}
 .ev-note{color:#b0a898;font-size:.82rem;line-height:2.1;margin-top:22px;text-align:right}
 .ev-empty{color:#c9c0b0;text-align:right}
-@media(max-width:480px){.ev{padding:14px;gap:14px}.ev-photo{width:calc(100% + 28px);margin:-14px -14px 0;height:150px}.ev-date{width:74px}}
+.ev-artist{height:270px;overflow:hidden;border-radius:16px 16px 0 0}
+.ev-artist .ev-blur{position:absolute;inset:0;filter:blur(22px) brightness(.55);transform:scale(1.2)}
+.ev-artist img:not(.ev-blur){position:relative;object-fit:contain}
+.ev-photo figcaption a{color:#fff;text-decoration:underline}
+@media(max-width:480px){.ev{padding:14px;gap:14px}.ev-photo{width:calc(100% + 28px);margin:-14px -14px 0;height:150px}.ev-artist{height:250px}.ev-date{width:74px}}

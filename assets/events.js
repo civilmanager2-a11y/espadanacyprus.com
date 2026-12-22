@@ -7,12 +7,27 @@
     'فاماگوستا': ['famagusta-old-town'], 'اسکله': ['iskele-church', 'karpaz-beach']
   };
   var PLACE = { 'kyrenia-harbour': 'بندر گیرنه', 'kyrenia-boat': 'گیرنه', 'bellapais-abbey': 'بلاپایس', 'nicosia-buyuk-han': 'بیوک‌هان، لفکوشا', 'famagusta-old-town': 'فاماگوستا', 'iskele-church': 'کلیسای تاریخی اسکله', 'karpaz-beach': 'ساحل کارپاز' };
+  // Freely licensed artist photos (Wikimedia Commons, cropped): file, photographer, licence, licence link, source page.
+  var ARTIST = {
+    "buray": ["buray", "Vincent Vega", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0", "https://commons.wikimedia.org/wiki/File:Buray_2024_04.jpg"],
+    "candan ercetin": ["candan-ercetin", "Turkcell", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Candan_Er%C3%A7etin_fyk_(cropped).jpg"],
+    "derya ulug": ["derya-ulug", "Müzikonair", "CC BY 3.0", "https://creativecommons.org/licenses/by/3.0", "https://commons.wikimedia.org/wiki/File:Derya_Ulu%C4%9F_(Mar_2024)_(cropped).png"],
+    "edis": ["edis", "MHIRM", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Edis_-_15._Radyo_Bo%C4%9Fazi%C3%A7i_%C3%96d%C3%BClleri_(1)_-_cropped.jpg"],
+    "ferhat gocer": ["ferhat-gocer", "Rıza Orman", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Ferhat_G%C3%B6%C3%A7er_cr.jpg"],
+    "kenan dogulu": ["kenan-dogulu", "Nevit Dilmen", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Kenan_Dogulu_1060880_Nevit.jpg"],
+    "kirac": ["kirac", "Oltnilhn", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Ali_Tufan_K%C4%B1ra%C3%A7.jpg"],
+    "ziynet sali": ["ziynet-sali", "WPC2011", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Ziynet.jpg"]
+  };
+  var plain = function (s) { return (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').toLowerCase().trim(); };
+  function link(txt, url) { var a = el('a', '', txt); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.dir = 'ltr'; return a; }
   function photo(e, n) {
-    var set = PHOTOS[e.city], own = /^assets\/img\//.test(e.image || ''), name = set && set[n % set.length];
-    if (!own && !name) return null;
-    var f = el('figure', 'ev-photo'), i = el('img');
-    i.src = own ? e.image : 'assets/img/' + name + '.jpg'; i.alt = ''; i.loading = 'lazy'; i.decoding = 'async';
-    f.append(i, el('figcaption', '', own ? 'عکس: ' + (e.imageCredit || e.source) : 'عکس شهر: ' + PLACE[name]));
+    var set = PHOTOS[e.city], own = /^assets\/img\//.test(e.image || ''), name = set && set[n % set.length], who = !own && ARTIST[plain(e.original)];
+    if (!own && !who && !name) return null;
+    var f = el('figure', who ? 'ev-photo ev-artist' : 'ev-photo'), i = el('img'), c = el('figcaption', '', own ? 'عکس: ' + (e.imageCredit || e.source) : who ? 'عکس آرشیوی: ' : 'عکس شهر: ' + PLACE[name]);
+    i.src = own ? e.image : 'assets/img/' + (who ? 'artists/' + who[0] : name) + '.jpg'; i.alt = who ? e.original : ''; i.loading = 'lazy'; i.decoding = 'async';
+    if (who) c.append(link(who[1], who[4]), '، ', link(who[2], who[3]));
+    if (who) { var bg = i.cloneNode(); bg.className = 'ev-blur'; bg.alt = ''; f.append(bg); }
+    f.append(i, c);
     return f;
   }
   var at = function (iso) { return new Date(iso + 'T12:00:00Z'); };

@@ -1,0 +1,42 @@
+.untold-btn{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:190px;margin-top:28px;padding:10px 34px;border:4px solid #fff;border-radius:4px;outline:4px solid #d3121f;background:#15110f;color:#fff;font-family:'Noto Nastaliq Urdu','IranNastaliq',serif;text-align:center;box-shadow:0 0 34px rgba(255,255,255,.16);transition:box-shadow .3s,outline-color .3s}
+.untold-btn canvas,.untold-hero canvas{position:absolute;inset:0;z-index:-2;width:100%;height:100%}
+.untold-btn::after,.untold-hero::after{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,rgba(0,0,0,.5),rgba(0,0,0,.28))}
+.untold-btn strong{flex:1;font-size:clamp(2rem,4.3vw,3.7rem);font-weight:700;line-height:2.3;text-shadow:0 3px 14px #000}
+.untold-side{flex:none;font-size:clamp(1.05rem,1.7vw,1.5rem);font-weight:700;line-height:2.4;padding:0 16px;background:#b80d19;transform:rotate(-7deg);box-shadow:0 4px 16px rgba(0,0,0,.5)}
+.untold-btn:hover{outline-color:#ff3b48;box-shadow:0 0 46px rgba(255,255,255,.34)}
+.untold-btn:focus-visible{outline-color:#ffc857}
+.untold-hero{position:relative;isolation:isolate;overflow:hidden;padding:70px 0 54px;background:#15110f;text-align:center}
+.untold-hero h1{margin:0;color:#fff;font-family:'Noto Nastaliq Urdu','IranNastaliq',serif;font-size:clamp(2.1rem,6vw,4.4rem);line-height:2.3;text-shadow:0 3px 14px #000}
+.untold-hero p{margin:0;color:#f3ece2;font-size:1.08rem;text-shadow:0 1px 8px #000}
+.untold-main{padding:50px 0 80px;color:#d6cdbf;line-height:2;text-align:right}
+.untold-promise{padding:24px 28px;border:1px solid #57493d;border-radius:14px;background:#1b1613}
+.untold-promise h2{margin:0 0 6px;color:#ffc857;font-size:1.2rem}
+.untold-promise p{margin:6px 0 0}
+.untold-promise strong,.untold-means strong{color:#fff}
+.untold-h{margin:46px 0 18px;color:#fff;font-size:1.7rem;font-weight:900}
+.untold-rules{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.untold-rules>div{padding:22px 26px;border-radius:14px;background:#171412;border-top:4px solid}
+.untold-rules .yes{border-color:#3fae6b}.untold-rules .no{border-color:#e0323f}
+.untold-rules h3{margin:0 0 8px;color:#fff;font-size:1.2rem}
+.untold-rules ul{margin:0;padding:0;list-style:none}
+.untold-rules li{position:relative;padding:5px 30px 5px 0}
+.untold-rules li::before{position:absolute;right:0;font-weight:900}
+.untold-rules .yes li::before{content:'✓';color:#5fd08d}.untold-rules .no li::before{content:'✕';color:#ff6b75}
+.untold-filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.untold-filters button{min-height:44px;padding:6px 20px;border:1px solid #4a3f37;border-radius:99px;background:none;color:#ddd3c5;font:inherit;font-size:.9rem;cursor:pointer}
+.untold-filters button[aria-pressed=true]{background:#c73e08;border-color:#c73e08;color:#fff}
+.untold-filters button:focus-visible,.untold-main a:focus-visible{outline:3px solid #ffc857;outline-offset:3px}
+.untold-list{columns:2;column-gap:16px}
+.untold-card{--c:#8fa3b8;break-inside:avoid;margin:0 0 16px;padding:22px 26px;border:1px solid #2c2622;border-right:5px solid var(--c);border-radius:14px;background:#171412;scroll-margin-top:100px}
+.untold-card.good{--c:#3fae6b}.untold-card.warn{--c:#e0323f}.untold-card.law{--c:#5b9bd5}.untold-card.view{--c:#ffc857}.untold-card.life{--c:#d58bd0}
+.untold-card h3{margin:4px 0 6px;color:#fff;font-size:1.18rem;font-weight:800;line-height:1.8}
+.untold-card p{margin:0 0 8px}
+.untold-meta,.untold-src{color:#b0a898;font-size:.85rem}
+.untold-meta b{margin-left:6px;padding:2px 12px;border:1px solid var(--c);border-radius:99px;color:#fff;font-weight:700}
+.untold-card .untold-means{padding:12px 16px;border-radius:10px;background:#221c18;color:#efe6d8}
+.untold-src a,.untold-fix a{color:#ffc857;text-decoration:underline}
+.untold-fix{margin-top:22px}
+@media(max-width:900px){.untold-btn{flex-direction:column;justify-content:center;gap:2px;padding:20px 14px 26px}.untold-btn strong{flex:none;order:-1}.untold-side{transform:rotate(-2deg);margin-top:8px}.untold-list{columns:1}.untold-rules{grid-template-columns:1fr}}
+@media(max-width:480px){.untold-hero{padding:44px 0 34px}.untold-card,.untold-rules>div,.untold-promise{padding:18px}}
+.untold-card h4{margin:12px 0 2px;color:#ffc857;font-size:1rem}
+.untold-card ul{margin:0 0 8px;padding:0 20px 0 0;list-style:disc}

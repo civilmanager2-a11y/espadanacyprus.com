@@ -166,6 +166,19 @@
    "added": "2026-12-22"
   },
   {
+   "id": "manual-concorde-aria-dinners",
+   "start": "2026-12-31",
+   "kind": "شام سال نو",
+   "title": "شام سال نو با موسیقی زنده",
+   "original": "Amara & Fornasetti",
+   "venue": "رستوران‌های هتل کنکورد آریا",
+   "city": "کیرنیا",
+   "detail": "بدون اقامت هم می‌شود رفت. آمارا (غذای ترکی و لبنانی): هر نفر ۸٬۵۰۰ لیر. فورناستی: هر نفر ۹٬۰۰۰ لیر. موسیقی زنده از ساعت ۲۲ تا ۰۰:۳۰.",
+   "source": "هتل‌های کنکورد",
+   "url": "https://concordehotels.com/tr/oteller/concorde-aria-hotel/ozel-teklifler",
+   "added": "2026-12-22"
+  },
+  {
    "id": "manual-concorde-ekin",
    "start": "2026-12-31",
    "kind": "کنسرت",
@@ -174,7 +187,8 @@
    "venue": "هتل کنکورد تاور",
    "city": "نیکوزیا",
    "source": "هتل‌های کنکورد",
-   "url": "https://concordehotels.com/tr/oteller/concorde-tower-hotel/konserler",
+   "url": "https://concordehotels.com/tr/oteller/concorde-tower-hotel/ozel-teklifler/yilbasi-konseri",
+   "detail": "ورودی هر نفر ۱۵٬۰۰۰ لیر، جدا از هزینهٔ اقامت؛ دست‌کم ۱ شب اقامت لازم است. از ۱۲ سال به بالا.",
    "added": "2026-12-22"
   },
   {
@@ -186,7 +200,8 @@
    "venue": "هتل کنکورد لاکچری، بافرا",
    "city": "اسکله",
    "source": "هتل‌های کنکورد",
-   "url": "https://concordehotels.com/tr/oteller/concorde-luxury-resort/konserler",
+   "url": "https://concordehotels.com/tr/oteller/concorde-luxury-resort/ozel-teklifler/yilbasi-konseri",
+   "detail": "فقط برای مهمانانی که در هتل اقامت دارند؛ با دست‌کم ۲ شب اقامت رایگان است. از ۱۲ سال به بالا.",
    "added": "2026-12-22"
   },
   {
@@ -198,7 +213,21 @@
    "venue": "هتل کنکورد آریا",
    "city": "کیرنیا",
    "source": "هتل‌های کنکورد",
-   "url": "https://concordehotels.com/tr/oteller/concorde-aria-hotel/konserler",
+   "url": "https://concordehotels.com/tr/oteller/concorde-aria-hotel/ozel-teklifler/yilbasi-konserleri",
+   "detail": "بخشی از بستهٔ اقامت سال نو هتل است؛ برای شب ۳۱ دسامبر دست‌کم ۳ شب اقامت لازم است. از ۱۲ سال به بالا.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "manual-concorde-tower-dinners",
+   "start": "2026-12-31",
+   "kind": "شام سال نو",
+   "title": "شام سال نو با موسیقی زنده",
+   "original": "Fornasetti, The Capital Grill, Vento Del Mare",
+   "venue": "رستوران‌های هتل کنکورد تاور",
+   "city": "نیکوزیا",
+   "detail": "بدون اقامت هم می‌شود رفت. سه رستوران: فورناستی، کپیتال گریل (استیک) و ونتو دل ماره (غذای دریایی). هر نفر ۷٬۵۰۰ لیر.",
+   "source": "هتل‌های کنکورد",
+   "url": "https://concordehotels.com/tr/oteller/concorde-tower-hotel/ozel-teklifler",
    "added": "2026-12-22"
   },
   {
@@ -306,7 +335,8 @@
    "venue": "هتل کنکورد آریا",
    "city": "کیرنیا",
    "source": "هتل‌های کنکورد",
-   "url": "https://concordehotels.com/tr/oteller/concorde-aria-hotel/konserler",
+   "url": "https://concordehotels.com/tr/oteller/concorde-aria-hotel/ozel-teklifler/yilbasi-konserleri",
+   "detail": "بخشی از بستهٔ اقامت سال نو هتل است. از ۱۲ سال به بالا.",
    "added": "2026-12-22"
   },
   {

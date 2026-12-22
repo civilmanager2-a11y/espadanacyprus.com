@@ -66,7 +66,7 @@ img{max-width:100%;display:block}
 .ham.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
 .ham.open span:nth-child(2){opacity:0}
 .ham.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
-.mob-menu{display:none;position:fixed;inset:0;z-index:140;background:rgba(10,10,10,.98);backdrop-filter:blur(20px);flex-direction:column;align-items:center;justify-content:center;gap:20px}
+.mob-menu{display:none;position:fixed;inset:0;z-index:140;background:rgba(10,10,10,.98);backdrop-filter:blur(20px);flex-direction:column;align-items:center;justify-content:safe center;gap:6px;padding:84px 0 24px;overflow-y:auto}
 .mob-menu.open{display:flex}
 .mob-menu a{color:#ddd;font-size:1.2rem;font-weight:600;padding:10px 20px;border-radius:10px;transition:all .3s}
 .mob-menu a:hover{color:var(--fire);background:rgba(232,74,14,.08)}
@@ -274,6 +274,7 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
 .stats{flex-direction:column;gap:18px}
 }
 </style>
+<link rel="stylesheet" href="assets/events.css">
 </head>
 <body>
 
@@ -310,6 +311,7 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
     <a href="#factory">کارخانه پوند</a>
     <a href="#regions">مناطق</a>
     <a href="#life">زندگی در قبرس</a>
+    <a href="#events">اخبار</a>
     <a href="#steps-s">مراحل</a>
     <a href="#reviews">نظرات</a>
   </div>
@@ -322,6 +324,7 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
   <a href="#factory" class="mob-l">کارخانه پوند</a>
   <a href="#regions" class="mob-l">مناطق</a>
   <a href="#life" class="mob-l">زندگی در قبرس</a>
+  <a href="#events" class="mob-l">اخبار</a>
   <a href="#steps-s" class="mob-l">مراحل</a>
   <a href="#reviews" class="mob-l">نظرات</a>
   <a href="contact.html" class="mob-l" style="color:var(--fire)">درخواست مشاوره</a>
@@ -452,6 +455,17 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
         </ul>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- NEWS & EVENTS -->
+<section class="sec" id="events" style="background:#0a0a0a;padding:100px 0">
+  <div class="inner inner-wide">
+    <div class="tag ru">این روزها در جزیره</div>
+    <h2 class="ru">اخبار <span class="hi">قبرس شمالی</span></h2>
+    <p class="sub ru">کنسرت‌ها، جشن‌ها و برنامه‌های شهری، با تاریخ ایرانی.</p>
+    <div data-events data-limit="4" style="margin-top:44px">در حال باز کردن فهرست…</div>
+    <a href="events.html" class="btn-f" style="margin-top:28px">همهٔ برنامه‌ها</a>
   </div>
 </section>
 
@@ -819,5 +833,6 @@ console.log("%c ESPADANA 🔥 Pound Factory ","background:#e84a0e;color:#fff;fon
 elevenlabs-convai{position:fixed!important;bottom:20px!important;right:20px!important;left:auto!important;inset-inline-end:20px!important;inset-inline-start:auto!important;z-index:999!important;direction:ltr!important}
 </style>
 
+<script src="assets/events.js" defer></script>
 </body>
 </html>

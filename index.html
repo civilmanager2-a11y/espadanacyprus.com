@@ -169,6 +169,63 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
 .rbox strong{display:block;font-size:.93rem;margin-bottom:4px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 22px rgba(255,200,87,.3)}
 .rbox span{color:#e9e1d3;font-size:.76rem;line-height:1.6;text-shadow:0 1px 3px rgba(0,0,0,.85)}
 
+/* ═══ LIFE IN NORTH CYPRUS ═══ */
+.life-grid{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:240px;gap:14px;margin-top:44px}
+.life-ph{position:relative;overflow:hidden;border-radius:18px;background:var(--dark3)}
+.life-big{grid-row:span 2}
+.life-wide{grid-column:span 2}
+.life-ph img{width:100%;height:100%;object-fit:cover}
+.life-ph figcaption{position:absolute;inset:auto 0 0;padding:56px 18px 14px;text-align:right;line-height:1.7;background:linear-gradient(transparent,rgba(10,10,10,.88))}
+.life-ph strong{display:block;color:#fff;font-size:1rem}
+.life-ph span{color:#e9e1d3;font-size:.82rem}
+.life-credit{color:#a89f92;font-size:.72rem;line-height:2;margin-top:14px;text-align:right}
+.life-credit a{text-decoration:underline;text-underline-offset:3px}
+.plan{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;margin-top:72px;text-align:right}
+.plan-fig{background:var(--cream);border-radius:20px;padding:18px}
+.plan-img{position:relative}
+.plan-img img{width:100%;height:auto;border-radius:12px}
+.plan-img i{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:var(--fire-deep);color:#fff;font-style:normal;font-weight:700;text-align:center;line-height:30px;box-shadow:0 0 0 3px #fff}
+.plan-fig figcaption{color:#4a4038;font-size:.82rem;text-align:center;margin-top:8px}
+.plan h3{font-size:clamp(1.3rem,2.4vw,1.8rem);font-weight:900;color:#fff;line-height:1.5;margin-bottom:18px}
+.plan li{display:flex;gap:14px;margin-bottom:16px;color:#c9c0b0;font-size:.9rem;line-height:1.9}
+.plan li b{color:#fff}
+.plan li i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--fire-deep);color:#fff;font-style:normal;font-weight:700;text-align:center;line-height:30px}
+@media(max-width:1024px){
+.life-grid{grid-template-columns:1fr 1fr}
+.life-big{grid-column:1/-1;grid-row:auto}
+.life-wide{grid-column:auto}
+.plan{grid-template-columns:1fr;gap:32px}
+}
+@media(max-width:480px){.life-grid{grid-auto-rows:200px;gap:10px}.plan-fig{padding:10px}.plan-img i{width:24px;height:24px;line-height:24px;font-size:.8rem;box-shadow:0 0 0 2px #fff}.life-ph figcaption{padding:44px 12px 10px}.life-ph span{font-size:.75rem}}
+
+/* ═══ PRICE GUIDE ═══ */
+.pg-types{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:44px}
+.pg-types div{background:rgba(22,22,22,.9);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:20px 10px}
+.pg-types strong{display:block;color:#fff;font-size:.95rem}
+.pg-types b{display:block;color:var(--gold);font-size:1.35rem;margin:4px 0}
+.pg-types span{display:block;color:#b0a898;font-size:.76rem}
+.pg-cols{display:grid;grid-template-columns:1.35fr 1fr;gap:44px;margin-top:56px;text-align:right;align-items:start}
+.pg-cols h3{color:#fff;font-size:1.15rem;margin-bottom:14px}
+.pg-tbl{width:100%;border-collapse:collapse;font-size:.88rem}
+.pg-tbl th,.pg-tbl td{padding:13px 8px;border-bottom:1px solid rgba(255,255,255,.1);text-align:right;vertical-align:top}
+.pg-tbl thead th{color:#b0a898;font-weight:500;font-size:.78rem}
+.pg-tbl tbody th{color:#fff;font-weight:700}
+.pg-tbl td{color:#e9e1d3}
+.pg-cost li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1);color:#c9c0b0;font-size:.86rem;line-height:1.9}
+.pg-cost b{color:#fff}
+.pg-new{color:#c9c0b0;font-size:.86rem;margin-top:14px}
+.pg-new b{color:var(--gold)}
+.pg-pay{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:48px;text-align:right}
+.pg-pay div{background:rgba(232,74,14,.09);border:1px solid rgba(232,74,14,.3);border-radius:18px;padding:26px 24px}
+.pg-pay h3{color:#fff;font-size:1.1rem;margin-bottom:8px}
+.pg-pay p{color:#d5ccbd;font-size:.88rem;line-height:2}
+@media(max-width:768px){.pg-pay{grid-template-columns:1fr}}
+.pg-note{color:#b0a898;font-size:.8rem;line-height:2;text-align:right;margin-top:28px}
+.pg-note a{text-decoration:underline;text-underline-offset:3px}
+.pg-not{color:#fff;font-weight:700}
+@media(max-width:1024px){.pg-types{grid-template-columns:repeat(2,1fr)}.pg-types div:last-child{grid-column:1/-1}.pg-cols{grid-template-columns:1fr}}
+@media(max-width:480px){.pg-tbl{font-size:.8rem}.pg-tbl th,.pg-tbl td{padding:11px 4px}.pg-tbl thead th{font-size:.7rem}}
+
 /* ═══ FOOTER ═══ */
 .foot{background:#060606;padding:60px 0 0;border-top:1px solid rgba(255,255,255,.04)}
 .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:40px;max-width:1200px;margin:0 auto;padding:0 36px 40px;border-bottom:1px solid rgba(255,255,255,.05)}
@@ -252,6 +309,7 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
     <a href="#why">چرا قبرس</a>
     <a href="#factory">کارخانه پوند</a>
     <a href="#regions">مناطق</a>
+    <a href="#life">زندگی در قبرس</a>
     <a href="#steps-s">مراحل</a>
     <a href="#reviews">نظرات</a>
   </div>
@@ -263,6 +321,7 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
   <a href="#why" class="mob-l">چرا قبرس</a>
   <a href="#factory" class="mob-l">کارخانه پوند</a>
   <a href="#regions" class="mob-l">مناطق</a>
+  <a href="#life" class="mob-l">زندگی در قبرس</a>
   <a href="#steps-s" class="mob-l">مراحل</a>
   <a href="#reviews" class="mob-l">نظرات</a>
   <a href="contact.html" class="mob-l" style="color:var(--fire)">درخواست مشاوره</a>
@@ -362,7 +421,87 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
   </div>
 </section>
 
-<!-- 5 ▸ CONSULTATION -->
+<!-- 5 ▸ LIFE IN NORTH CYPRUS -->
+<section class="sec" id="life" style="background:#0d0d0d;padding:100px 0">
+  <div class="inner inner-wide">
+    <div class="tag ru">پیش از ملک، زندگی را ببینید</div>
+    <h2 class="ru">زندگی در <span class="hi">قبرس شمالی</span></h2>
+    <p class="sub ru">خانه فقط چهار دیوار نیست. این‌ها عکس‌های واقعی از شهرها، ساحل‌ها و حال‌وهوای این منطقه‌اند.</p>
+    <div class="life-grid">
+      <figure class="life-ph life-big ru"><img src="assets/img/kyrenia-boat.jpg" alt="قایق سفید روی آب آبی کیرنیا" loading="lazy" decoding="async"><figcaption><strong>کیرنیا (گیرنه)</strong><span>قایق‌سواری و قدم زدن در بندر قدیمی</span></figcaption></figure>
+      <figure class="life-ph ru"><img src="assets/img/nicosia-buyuk-han.jpg" alt="حیاط کاروانسرای بیوک‌هان با طاق‌های سنگی و میزهای کافه" loading="lazy" decoding="async"><figcaption><strong>نیکوزیا (لفکوشا)</strong><span>کافه و صنایع دستی در کاروانسرای بیوک‌هان</span></figcaption></figure>
+      <figure class="life-ph ru"><img src="assets/img/karpaz-beach.jpg" alt="ساحل خلوت و دریای آرام در کارپاز" loading="lazy" decoding="async"><figcaption><strong>کارپاز</strong><span>ساحل‌های خلوت و طبیعت بکر</span></figcaption></figure>
+      <figure class="life-ph ru"><img src="assets/img/famagusta-old-town.jpg" alt="میدان شهر قدیم فاماگوستا و بنای گوتیک لالا مصطفی پاشا" loading="lazy" decoding="async"><figcaption><strong>فاماگوستا</strong><span>شهر تاریخی کنار دریا</span></figcaption></figure>
+      <figure class="life-ph ru"><img src="assets/img/bellapais-abbey.jpg" alt="صومعهٔ سنگی بلاپایس میان درختان سرو و نخل" loading="lazy" decoding="async"><figcaption><strong>بلاپایس</strong><span>روستایی در دامنهٔ کوه، نزدیک کیرنیا</span></figcaption></figure>
+      <figure class="life-ph ru"><img src="assets/img/kyrenia-harbour.jpg" alt="قلعهٔ کیرنیا، قایق‌ها و ساختمان‌های کنار بندر" loading="lazy" decoding="async"><figcaption><strong>مرکز کیرنیا (گیرنه)</strong><span>قلعه، بندر و شهر قدیم کنار آب</span></figcaption></figure>
+      <figure class="life-ph life-wide ru"><img src="assets/img/iskele-square.jpg" alt="میدان شهر اسکله با آب‌نما و خانه‌های اطراف" loading="lazy" decoding="async"><figcaption><strong>اسکله</strong><span>میدان شهر؛ عکس سال ۲۰۱۵</span></figcaption></figure>
+    </div>
+    <p class="life-credit">عکس‌ها از ویکی‌مدیا کامنز، با برش. <a href="https://commons.wikimedia.org/wiki/File:A_Boat_On_Kyrenia_Harbour_-_panoramio.jpg" target="_blank" rel="noopener">کیرنیا (گیرنه)</a>: <bdi>Tevfik Teker</bdi>، <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener"><bdi>CC BY 3.0</bdi></a> · <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCy%C3%BCk_Han_(43722761521).jpg" target="_blank" rel="noopener">نیکوزیا (لفکوشا)</a>: <bdi>dronepicr</bdi>، <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener"><bdi>CC BY 2.0</bdi></a> · <a href="https://commons.wikimedia.org/wiki/File:Beach_in_Karpaz,_Northern_Cyprus.jpg" target="_blank" rel="noopener">کارپاز</a>: <bdi>Michal Klajban</bdi>، <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener"><bdi>CC BY-SA 4.0</bdi></a> · <a href="https://commons.wikimedia.org/wiki/File:Famagusta_-_Gazimagusa_Altstadt_7.jpg" target="_blank" rel="noopener">فاماگوستا</a>: <bdi>Zairon</bdi>، <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener"><bdi>CC BY-SA 4.0</bdi></a> · <a href="https://commons.wikimedia.org/wiki/File:Bellapais_Abbey,_Bellapais,_Kyrenia,_Cyprus._%D0%98%D1%8E%D0%BD%D1%8C_2012_-_panoramio.jpg" target="_blank" rel="noopener">بلاپایس</a>: <bdi>Vadim Indeikin</bdi>، <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener"><bdi>CC BY-SA 3.0</bdi></a> · <a href="https://commons.wikimedia.org/wiki/File:Girne_Festung_vom_Hafen_aus.jpg" target="_blank" rel="noopener">مرکز کیرنیا (گیرنه)</a>: <bdi>Josef Moser</bdi>، <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener"><bdi>CC BY-SA 4.0</bdi></a> · <a href="https://commons.wikimedia.org/wiki/File:%C4%B0skele_Trikomo_main_square_July_2015.jpg" target="_blank" rel="noopener">اسکله</a>: <bdi>Nikolay Kazak</bdi>، <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener"><bdi>CC BY-SA 4.0</bdi></a></p>
+    <div class="plan">
+      <figure class="plan-fig ru">
+        <div class="plan-img"><img src="assets/img/plan-sample.webp" width="900" height="600" loading="lazy" decoding="async" alt="طرح سه‌بعدی نمونهٔ یک آپارتمان یک‌خوابه با نشیمن، آشپزخانه، حمام و بالکن"><i style="left:43%;top:42%" aria-hidden="true">۱</i><i style="left:77%;top:19%" aria-hidden="true">۲</i><i style="left:83%;top:48%" aria-hidden="true">۳</i><i style="left:42%;top:94%" aria-hidden="true">۴</i></div>
+        <figcaption>طرح سه‌بعدی، نمونهٔ آموزشی؛ مربوط به پروژهٔ خاصی نیست.</figcaption>
+      </figure>
+      <div class="ru">
+        <h3>پلان را مثل یک کارشناس ببینید</h3>
+        <ul>
+          <li><i>۱</i><div><b>متراژ واقعی:</b> بپرسید متراژ قرارداد فقط فضای داخل است یا بالکن و سهم مشاعات را هم دارد.</div></li>
+          <li><i>۲</i><div><b>نور و جهت:</b> پنجره‌ها رو به کدام سمت‌اند و چه چیزی ممکن است بعداً جلویشان ساخته شود؟</div></li>
+          <li><i>۳</i><div><b>بالکن:</b> متراژش جدا نوشته شده و اندازه‌اش برای یک میز و صندلی کافی است؟</div></li>
+          <li><i>۴</i><div><b>بیرون از در:</b> حق استفاده از استخر، پارکینگ و آسانسور باید در قرارداد خود شما نوشته شده باشد.</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 ▸ PRICE GUIDE -->
+<section class="sec" id="prices" style="background:#0a0a0a;padding:100px 0">
+  <div class="inner inner-wide">
+    <div class="tag ru">راهنمای قیمت بازار</div>
+    <h2 class="ru">با چه بودجه‌ای، <span class="hi">چه ملکی</span>؟</h2>
+    <p class="sub ru">قیمت درخواستی در بازار قبرس شمالی، به پوند. رقم بزرگ آپارتمان‌ها میانهٔ نوساز است. تاریخ ارقام: نوساز اوت ۲۰۲۶، آگهی‌ها دسامبر ۲۰۲۶</p>
+    <div class="pg-types ru">
+      <div><strong>استودیو</strong><b>۱۶۰٬۵۰۰</b><span>میانهٔ نوساز</span><span>همهٔ آگهی‌ها: ۷۵٬۰۰۰</span></div>
+      <div><strong>یک‌خوابه (۱+۱)</strong><b>۲۲۱٬۹۰۰</b><span>میانهٔ نوساز</span><span>همهٔ آگهی‌ها: ۱۰۵٬۰۰۰</span></div>
+      <div><strong>دوخوابه (۲+۱)</strong><b>۲۹۱٬۹۰۰</b><span>میانهٔ نوساز</span><span>همهٔ آگهی‌ها: ۱۳۸٬۰۰۰</span></div>
+      <div><strong>سه‌خوابه (۳+۱)</strong><b>۳۷۲٬۰۰۰</b><span>میانهٔ نوساز</span><span>همهٔ آگهی‌ها: ۱۸۵٬۰۰۰</span></div>
+      <div><strong>ویلا و خانهٔ مستقل</strong><b>۴۹۳٬۰۰۰</b><span>همهٔ آگهی‌ها</span><span>فقط کیرنیا</span></div>
+    </div>
+    <div class="pg-cols">
+      <div class="ru">
+        <h3>قیمت هر متر در همهٔ آگهی‌ها (پوند)</h3>
+        <table class="pg-tbl">
+          <thead><tr><th scope="col">منطقه</th><th scope="col">آپارتمان</th><th scope="col">ویلا</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">کیرنیا (گیرنه)</th><td>۱٬۶۹۰ تا ۱٬۷۷۰</td><td>۲٬۱۹۰</td></tr>
+            <tr><th scope="row">اسکله</th><td>۱٬۳۹۰ تا ۱٬۷۰۰</td><td>۱٬۷۰۰</td></tr>
+            <tr><th scope="row">فاماگوستا *</th><td>۱٬۳۲۰ تا ۱٬۶۰۰</td><td>۱٬۷۳۰</td></tr>
+            <tr><th scope="row">نیکوزیا (لفکوشا)</th><td>۱٬۱۳۰ تا ۱٬۱۷۰</td><td>۱٬۵۰۰</td></tr>
+          </tbody>
+        </table>
+        <p class="pg-new"><b>نوساز گران‌تر است:</b> میانهٔ هر متر در فهرست سازندگان حدود ۲٬۸۳۰ پوند است.</p>
+      </div>
+      <div class="ru">
+        <h3>هزینه‌هایی که در قیمت آگهی نیست</h3>
+        <ul class="pg-cost">
+          <li><b>انتقال سند:</b> نرخ خریدار خارجی در سال ۲۰۲۶ عوض شده و منابع مختلف از ۴٪ تا ۱۲٪ نوشته‌اند. نرخ روز را پیش از امضا از ادارهٔ ثبت بپرسید.</li>
+          <li><b>مالیات بر ارزش افزوده:</b> معمولاً ۵٪ برای ملک نوساز.</li>
+          <li><b>تمبر قرارداد:</b> حدود ۰٫۵٪ مبلغ قرارداد.</li>
+          <li><b>وکیل مستقل و انشعاب‌ها:</b> رقمش را پیش از پیش‌پرداخت، کتبی بگیرید.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="pg-pay ru">
+      <div><h3>خرید اقساطی</h3><p>بسیاری از سازنده‌ها پرداخت مرحله‌ای می‌پذیرند. پیش‌پرداخت، مدت و شرایط هر ملک را پیش از امضا، کتبی به شما نشان می‌دهیم.</p></div>
+      <div><h3>تهاتر با ملک مسکونی در منطقهٔ یک تهران</h3><p>اگر در منطقهٔ یک ملک مسکونی دارید، امکان معاوضهٔ آن را بررسی می‌کنیم. طرف معاملهٔ ملک تهران خود اسپاداناست؛ قیمت را کارشناس رسمی مستقل تعیین می‌کند و انجام تهاتر به بررسی سند، تأیید وکیل و توافق دو طرف بستگی دارد.</p></div>
+    </div>
+    <p class="pg-note"><span class="pg-not">این ارقام برای آشنایی با بازار است و پیشنهاد فروش هیچ ملکی نیست.</span> قیمت آگهی با قیمت نهایی معامله فرق دارد. اسن‌تپه جزو کیرنیا حساب شده است. * آگهی‌های فاماگوستا و استودیو کم است و رقمشان تقریبی‌تر است.<br>منابع: <a href="https://evlek.app/en/fiyat-endeksi" target="_blank" rel="noopener nofollow">شاخص قیمت <bdi>Evlek</bdi></a>، ۲۲ دسامبر ۲۰۲۶ (همهٔ آگهی‌ها) و <a href="https://ncpropertyindex.tagmac.dev/" target="_blank" rel="noopener nofollow"><bdi>North Cyprus Property Price Index by tagmac.dev</bdi></a>، ۲۱ دسامبر ۲۰۲۶ (هر متر آپارتمان و ویلا، <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener"><bdi>CC BY 4.0</bdi></a>). میانهٔ نوساز از فهرست قیمت اوت ۲۰۲۶ سازندگان است، گردآوری <bdi>northerncyprusforsale.com</bdi>، و بیشتر واحدهایش در اسکله است. ارقام هر متر گرد شده‌اند.</p>
+    <a href="contact.html" class="btn-f ru" style="margin-top:32px">ملک مناسب بودجهٔ من را بررسی کنید</a>
+  </div>
+</section>
+
+<!-- 7 ▸ CONSULTATION -->
 <section class="sec" id="consultation" style="padding:100px 0">
   <div class="sec-bg"><img src="https://images.pexels.com/photos/31817160/pexels-photo-31817160.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=2000" alt="" style="opacity:.12"></div>
   <div class="inner inner-wide">
@@ -373,7 +512,7 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
   </div>
 </section>
 
-<!-- 7 ▸ STEPS -->
+<!-- 8 ▸ STEPS -->
 <section class="sec" id="steps-s" style="background:#0d0d0d;padding:100px 0">
   <div class="inner inner-wide">
     <div class="tag ru">از رؤیا تا کلید</div>
@@ -388,7 +527,7 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
   </div>
 </section>
 
-<!-- 7 ▸ PARTNERS -->
+<!-- 9 ▸ PARTNERS -->
 <section class="sec" style="min-height:auto;padding:50px 0;background:var(--dark);border-top:1px solid rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.04)">
   <div class="inner inner-wide">
     <p style="color:var(--muted);font-size:.8rem;text-align:center;margin-bottom:18px">منابع و سایت‌های رفرنس بازار املاک قبرس شمالی</p>
@@ -400,7 +539,7 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
   </div>
 </section>
 
-<!-- 8 ▸ TESTIMONIALS -->
+<!-- 10 ▸ TESTIMONIALS -->
 <section class="sec" id="reviews" style="padding:100px 0;background:#0a0a0a">
   <div class="sec-bg"><img src="https://images.pexels.com/photos/14909610/pexels-photo-14909610.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=2000" alt="مارینا" style="opacity:.06"></div>
   <div class="inner inner-wide">
@@ -427,7 +566,7 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
   </div>
 </section>
 
-<!-- 9 ▸ FINAL CTA -->
+<!-- 11 ▸ FINAL CTA -->
 <section class="sec" id="cta-end" style="background:radial-gradient(ellipse at center bottom,rgba(232,74,14,.12),transparent 70%),var(--dark)">
   <div class="sec-bg"><img src="https://images.pexels.com/photos/33630383/pexels-photo-33630383.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=2000" alt="غروب ساحل"></div>
   <div class="glow" style="bottom:-200px;left:30%"></div>

@@ -4,9 +4,9 @@
   // Freely licensed city photos (credits on the page). An event may bring its own: image + imageCredit, only with permission.
   var PHOTOS = {
     'کیرنیا': ['kyrenia-harbour', 'kyrenia-boat', 'bellapais-abbey'], 'نیکوزیا': ['nicosia-buyuk-han'],
-    'فاماگوستا': ['famagusta-old-town'], 'اسکله': ['iskele-square', 'karpaz-beach']
+    'فاماگوستا': ['famagusta-old-town'], 'اسکله': ['iskele-church', 'karpaz-beach']
   };
-  var PLACE = { 'kyrenia-harbour': 'بندر گیرنه', 'kyrenia-boat': 'گیرنه', 'bellapais-abbey': 'بلاپایس', 'nicosia-buyuk-han': 'بیوک‌هان، لفکوشا', 'famagusta-old-town': 'فاماگوستا', 'iskele-square': 'میدان اسکله', 'karpaz-beach': 'ساحل کارپاز' };
+  var PLACE = { 'kyrenia-harbour': 'بندر گیرنه', 'kyrenia-boat': 'گیرنه', 'bellapais-abbey': 'بلاپایس', 'nicosia-buyuk-han': 'بیوک‌هان، لفکوشا', 'famagusta-old-town': 'فاماگوستا', 'iskele-church': 'کلیسای تاریخی اسکله', 'karpaz-beach': 'ساحل کارپاز' };
   function photo(e, n) {
     var set = PHOTOS[e.city], own = /^assets\/img\//.test(e.image || ''), name = set && set[n % set.length];
     if (!own && !name) return null;

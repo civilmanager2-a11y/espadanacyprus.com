@@ -226,6 +226,15 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
 @media(max-width:1024px){.pg-types{grid-template-columns:repeat(2,1fr)}.pg-types div:last-child{grid-column:1/-1}.pg-cols{grid-template-columns:1fr}}
 @media(max-width:480px){.pg-tbl{font-size:.8rem}.pg-tbl th,.pg-tbl td{padding:11px 4px}.pg-tbl thead th{font-size:.7rem}}
 
+/* ═══ NEWS BUTTON ═══ */
+.news-btn{position:absolute;z-index:5;top:100px;right:36px;display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:8px 24px;border-radius:12px;border:2px solid #fff;background:#c8001a;color:#fff;font-size:1.05rem;font-weight:800;white-space:nowrap;box-shadow:0 0 6px #fff,0 0 20px rgba(255,255,255,.7),inset 0 0 8px rgba(255,255,255,.45);transition:background .3s,box-shadow .3s}
+.news-btn i{width:11px;height:11px;border-radius:50%;background:#fff;animation:news-dot 1.4s ease-in-out infinite}
+.news-btn:hover{background:#a80016;box-shadow:0 0 10px #fff,0 0 32px rgba(255,255,255,.9),inset 0 0 10px rgba(255,255,255,.55)}
+.news-btn:focus-visible{outline:3px solid var(--gold);outline-offset:5px}
+@keyframes news-dot{50%{opacity:.25;transform:scale(.75)}}
+@media(max-width:768px){.news-btn{top:88px;right:18px;font-size:.95rem;padding:8px 18px;min-height:44px}#hero .inner{padding-top:156px}}
+@media(prefers-reduced-motion:reduce){.news-btn i{animation:none}}
+
 /* ═══ FOOTER ═══ */
 .foot{background:#060606;padding:60px 0 0;border-top:1px solid rgba(255,255,255,.04)}
 .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:40px;max-width:1200px;margin:0 auto;padding:0 36px 40px;border-bottom:1px solid rgba(255,255,255,.05)}
@@ -337,6 +346,7 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
 
 <!-- 1 ▸ HERO -->
 <section class="sec" id="hero">
+  <a href="events.html" class="news-btn"><i aria-hidden="true"></i>اخبار قبرس شمالی</a>
   <div class="sec-bg"><img src="https://images.pexels.com/photos/12861106/pexels-photo-12861106.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=2000" alt="بندر کیرنیا"></div>
   <div class="glow" style="top:-80px;right:15%"></div>
   <div class="inner">

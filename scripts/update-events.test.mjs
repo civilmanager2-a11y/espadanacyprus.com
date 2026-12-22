@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseMerit, parseElexus, parseSapphire, parseIcs, merge, text } from './update-events.mjs';
+import { parseMerit, parseElexus, parseSapphire, parseIcs, merge, sourceDates, text } from './update-events.mjs';
 
 const card = (d, m, y, hotel, name) => `<div data-concert-id="1"><p class="date">${d}</p><p class="month">${m}</p><p class="year">${y}</p>
 <p class="card-title square-title"> ${hotel} </p><p class="card-text square-text row"><span>${name}</span></p></div>`;
@@ -38,4 +38,8 @@ test('merge: newest news first, first-seen date is kept', () => {
   const e = (id, start) => ({ id, start, title: 'x' });
   const r = merge([[e('a', '2026-12-25'), e('b', '2027-01-20'), e('c', '2027-01-05')]], '2026-12-24', [{ id: 'a', added: '2026-12-22' }]);
   assert.deepEqual(r.map((x) => [x.id, x.added]), [['c', '2026-12-24'], ['b', '2026-12-24'], ['a', '2026-12-22']]);
+});
+test('a failed source keeps its last successful date', () => {
+  const r = sourceDates(['a', 'b', 'c'], new Set(['a']), [{ name: 'a', checked: '2026-12-22' }, { name: 'b', checked: '2026-12-22' }], '2026-12-25');
+  assert.deepEqual(r, [{ name: 'a', checked: '2026-12-25' }, { name: 'b', checked: '2026-12-22' }]);
 });

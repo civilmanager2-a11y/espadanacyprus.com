@@ -13,6 +13,10 @@
    "checked": "2026-12-22"
   },
   {
+   "name": "هتل آرکین اسکله",
+   "checked": "2026-12-22"
+  },
+  {
    "name": "شهرداری فاماگوستا",
    "checked": "2026-12-22"
   }
@@ -31,6 +35,19 @@
    "detail": "کنسرت، کارگاه هنری، برنامهٔ کودکان و نمایش برف. سه‌شنبه تا جمعه از ساعت ۱۶، شنبه و یکشنبه از ساعت ۱۱. کنسرت فکری کارایل: شنبه ساعت ۲۰.",
    "source": "روزنامهٔ ینی‌دوزن",
    "url": "https://www.yeniduzen.com/ltbden-lefkosaya-alti-gunluk-yeni-yil-soleni-202971h.htm",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "arkin-2026-12-24-christmas",
+   "start": "2026-12-24",
+   "kind": "جشن کریسمس",
+   "title": "برنامهٔ کریسمس",
+   "original": "Christmas",
+   "time": "12:00",
+   "venue": "هتل آرکین اسکله",
+   "city": "اسکله",
+   "source": "هتل آرکین اسکله",
+   "url": "https://www.thearkiniskele.com/event-details-registration/christmas",
    "added": "2026-12-22"
   },
   {
@@ -75,6 +92,19 @@
    "added": "2026-12-22"
   },
   {
+   "id": "arkin-2026-12-26-ido-tatlises",
+   "start": "2026-12-26",
+   "kind": "کنسرت",
+   "title": "کنسرت ایدو تاتلیسس",
+   "original": "İdo Tatlıses",
+   "time": "20:00",
+   "venue": "هتل آرکین اسکله",
+   "city": "اسکله",
+   "source": "هتل آرکین اسکله",
+   "url": "https://www.thearkiniskele.com/event-details-registration/ido-tatlises",
+   "added": "2026-12-22"
+  },
+  {
    "id": "sapphire-2026-12-26-arem-arman",
    "start": "2026-12-26",
    "kind": "کنسرت",
@@ -108,6 +138,19 @@
    "city": "کیرنیا",
    "source": "هتل الکسوس",
    "url": "https://elexushotel.com.tr/tr/etkinlikler",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "arkin-2026-12-31-candan-ercetin",
+   "start": "2026-12-31",
+   "kind": "کنسرت",
+   "title": "کنسرت جاندان ارچتین",
+   "original": "Candan Erçetin",
+   "time": "21:00",
+   "venue": "هتل آرکین اسکله",
+   "city": "اسکله",
+   "source": "هتل آرکین اسکله",
+   "url": "https://www.thearkiniskele.com/event-details-registration/candan-ercetin",
    "added": "2026-12-22"
   },
   {
@@ -291,6 +334,32 @@
    "added": "2026-12-22"
   },
   {
+   "id": "arkin-2027-01-09-cevdet-bagca",
+   "start": "2027-01-09",
+   "kind": "کنسرت",
+   "title": "کنسرت جودت باغجا",
+   "original": "Cevdet Bağca",
+   "time": "20:00",
+   "venue": "هتل آرکین اسکله",
+   "city": "اسکله",
+   "source": "هتل آرکین اسکله",
+   "url": "https://www.thearkiniskele.com/event-details-registration/cevdet-bagca",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "arkin-2027-01-16-seda-mete",
+   "start": "2027-01-16",
+   "kind": "کنسرت",
+   "title": "کنسرت سدا مته",
+   "original": "Seda Mete",
+   "time": "20:00",
+   "venue": "هتل آرکین اسکله",
+   "city": "اسکله",
+   "source": "هتل آرکین اسکله",
+   "url": "https://www.thearkiniskele.com/event-details-registration/seda-mete-1",
+   "added": "2026-12-22"
+  },
+  {
    "id": "sapphire-2027-01-23-serkan-kaya",
    "start": "2027-01-23",
    "kind": "کنسرت",
@@ -300,6 +369,19 @@
    "city": "اسکله",
    "source": "هتل گرند سافایر",
    "url": "https://www.grandsapphireresort.com/en/page/event-calendar",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "arkin-2027-01-29-yasar-ipek",
+   "start": "2027-01-29",
+   "kind": "کنسرت",
+   "title": "کنسرت یاشار ایپک",
+   "original": "Yaşar İpek",
+   "time": "20:00",
+   "venue": "هتل آرکین اسکله",
+   "city": "اسکله",
+   "source": "هتل آرکین اسکله",
+   "url": "https://www.thearkiniskele.com/event-details-registration/yasar-ipek",
    "added": "2026-12-22"
   },
   {

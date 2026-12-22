@@ -26,6 +26,8 @@ const ARTISTS = {
   'gokhan tepe': 'گوکهان تپه', 'ebru gundes': 'ابرو گوندش', 'ferhat gocer': 'فرهات گوچر',
   'kenan dogulu': 'کنان دوغولو', 'derya ulug': 'دریا اولوغ', 'selcuk balci': 'سلچوک بالجی', 'gulden': 'گولدن',
   'yahya': 'یحیی', 'umit akdeniz': 'امیت آکدنیز', 'arem ♠ arman': 'آرم و آرمان',
+  'candan ercetin': 'جاندان ارچتین', 'ido tatlises': 'ایدو تاتلیسس', 'cevdet bagca': 'جودت باغجا',
+  'seda mete': 'سدا مته', 'yasar ipek': 'یاشار ایپک',
   'ozcan deniz': 'اوزجان دنیز', 'funda arar - kubat': 'فوندا آرار و کوبات',
 };
 const KINDS = [
@@ -95,6 +97,23 @@ export function parseSapphire(html) {
   return [...out.values()];
 }
 
+// The page embeds its calendar as JSON (Wix Events); times there are UTC.
+export function parseArkin(html) {
+  const out = new Map();
+  const local = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Nicosia', dateStyle: 'short', timeStyle: 'short' });
+  const re = /"startDate":"(20\d\d-[^"]+Z)"(?:(?!"startDate":)[\s\S])*?"title":("(?:[^"\\]|\\.)*")(?:(?!"startDate":)[\s\S])*?"slug":"([^"]+)"/g;
+  for (const [, utc, title, slug] of html.matchAll(re)) {
+    const [start, time] = local.format(new Date(utc)).split(' ');
+    const e = concert('arkin-', start, text(JSON.parse(title)), {
+      time, venue: 'هتل آرکین اسکله', city: 'اسکله', source: 'هتل آرکین اسکله',
+      url: `https://www.thearkiniskele.com/event-details-registration/${encodeURIComponent(slug)}`,
+    });
+    if (/christmas|noel/i.test(e.original)) Object.assign(e, { kind: 'جشن کریسمس', title: 'برنامهٔ کریسمس' });
+    out.set(e.id, e);
+  }
+  return [...out.values()];
+}
+
 export function parseIcs(ics) {
   const un = (s = '') => text(s.replace(/\\n/gi, ' ').replace(/\\([,;\\])/g, '$1'));
   return ics.replace(/\r?\n[ \t]/g, '').split('BEGIN:VEVENT').slice(1).flatMap((v) => {
@@ -134,6 +153,7 @@ const SOURCES = [
   { prefix: 'merit-', name: 'هتل‌های مریت', url: 'https://www.merithotels.com/konserler', parse: parseMerit, valid: (b) => b.includes('data-concert-id') },
   { prefix: 'elexus-', name: 'هتل الکسوس', url: 'https://elexushotel.com.tr/tr/etkinlikler', parse: parseElexus, valid: (b) => b.includes('Etkinlikler & Konserler') || b.includes('Etkinlikler &amp; Konserler') },
   { prefix: 'sapphire-', name: 'هتل گرند سافایر', url: 'https://www.grandsapphireresort.com/en/page/event-calendar', parse: parseSapphire, valid: (b) => b.includes('venueAccordion') },
+  { prefix: 'arkin-', name: 'هتل آرکین اسکله', url: 'https://www.thearkiniskele.com/event', parse: parseArkin, valid: (b) => b.includes('ARKIN ISKELE EVENTS') },
   { prefix: 'magusa-', name: 'شهرداری فاماگوستا', url: 'https://www.gazimagusabelediyesi.org/events.ics', parse: parseIcs, valid: (b) => b.startsWith('BEGIN:VCALENDAR') },
 ];
 

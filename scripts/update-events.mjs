@@ -26,6 +26,8 @@ const ARTISTS = {
   'gokhan tepe': 'گوکهان تپه', 'ebru gundes': 'ابرو گوندش', 'ferhat gocer': 'فرهات گوچر',
   'kenan dogulu': 'کنان دوغولو', 'derya ulug': 'دریا اولوغ', 'selcuk balci': 'سلچوک بالجی', 'gulden': 'گولدن',
   'yahya': 'یحیی', 'umit akdeniz': 'امیت آکدنیز', 'arem ♠ arman': 'آرم و آرمان',
+  'candan ercetin': 'جاندان ارچتین', 'ido tatlises': 'ایدو تاتلیسس', 'cevdet bagca': 'جودت باغجا',
+  'seda mete': 'سدا مته', 'yasar ipek': 'یاشار ایپک',
   'ozcan deniz': 'اوزجان دنیز', 'funda arar - kubat': 'فوندا آرار و کوبات',
 };
 const KINDS = [
@@ -95,6 +97,23 @@ export function parseSapphire(html) {
   return [...out.values()];
 }
 
+// The page embeds its calendar as JSON (Wix Events); times there are UTC.
+export function parseArkin(html) {
+  const out = new Map();
+  const local = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Nicosia', dateStyle: 'short', timeStyle: 'short' });
+  const re = /"startDate":"(20\d\d-[^"]+Z)"(?:(?!"startDate":)[\s\S])*?"title":("(?:[^"\\]|\\.)*")(?:(?!"startDate":)[\s\S])*?"slug":"([^"]+)"/g;
+  for (const [, utc, title, slug] of html.matchAll(re)) {
+    const [start, time] = local.format(new Date(utc)).split(' ');
+    const e = concert('arkin-', start, text(JSON.parse(title)), {
+      time, venue: 'هتل آرکین اسکله', city: 'اسکله', source: 'هتل آرکین اسکله',
+      url: `https://www.thearkiniskele.com/event-details-registration/${encodeURIComponent(slug)}`,
+    });
+    if (/christmas|noel/i.test(e.original)) Object.assign(e, { kind: 'جشن کریسمس', title: 'برنامهٔ کریسمس' });
+    out.set(e.id, e);
+  }
+  return [...out.values()];
+}
+
 export function parseIcs(ics) {
   const un = (s = '') => text(s.replace(/\\n/gi, ' ').replace(/\\([,;\\])/g, '$1'));
   return ics.replace(/\r?\n[ \t]/g, '').split('BEGIN:VEVENT').slice(1).flatMap((v) => {
@@ -131,23 +150,32 @@ export function merge(lists, today, old = []) {
 }
 
 const SOURCES = [
-  { prefix: 'merit-', url: 'https://www.merithotels.com/konserler', parse: parseMerit, valid: (b) => b.includes('data-concert-id') },
-  { prefix: 'elexus-', url: 'https://elexushotel.com.tr/tr/etkinlikler', parse: parseElexus, valid: (b) => b.includes('Etkinlikler & Konserler') || b.includes('Etkinlikler &amp; Konserler') },
-  { prefix: 'sapphire-', url: 'https://www.grandsapphireresort.com/en/page/event-calendar', parse: parseSapphire, valid: (b) => b.includes('venueAccordion') },
-  { prefix: 'magusa-', url: 'https://www.gazimagusabelediyesi.org/events.ics', parse: parseIcs, valid: (b) => b.startsWith('BEGIN:VCALENDAR') },
+  { prefix: 'merit-', name: 'هتل‌های مریت', url: 'https://www.merithotels.com/konserler', parse: parseMerit, valid: (b) => b.includes('data-concert-id') },
+  { prefix: 'elexus-', name: 'هتل الکسوس', url: 'https://elexushotel.com.tr/tr/etkinlikler', parse: parseElexus, valid: (b) => b.includes('Etkinlikler & Konserler') || b.includes('Etkinlikler &amp; Konserler') },
+  { prefix: 'sapphire-', name: 'هتل گرند سافایر', url: 'https://www.grandsapphireresort.com/en/page/event-calendar', parse: parseSapphire, valid: (b) => b.includes('venueAccordion') },
+  { prefix: 'arkin-', name: 'هتل آرکین اسکله', url: 'https://www.thearkiniskele.com/event', parse: parseArkin, valid: (b) => b.includes('ARKIN ISKELE EVENTS') },
+  { prefix: 'magusa-', name: 'شهرداری فاماگوستا', url: 'https://www.gazimagusabelediyesi.org/events.ics', parse: parseIcs, valid: (b) => b.startsWith('BEGIN:VCALENDAR') },
 ];
+
+// A source keeps the date of its last successful read; a failed read never moves it.
+export function sourceDates(names, readNow, old = [], today) {
+  return names.flatMap((name) => {
+    const checked = readNow.has(name) ? today : old.find((s) => s.name === name)?.checked;
+    return checked ? [{ name, checked }] : [];
+  });
+}
 
 async function main() {
   const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Nicosia' }).format(new Date());
   const old = JSON.parse(await readFile(OUT, 'utf8').catch(() => '{"events":[]}'));
   const manual = JSON.parse(await readFile(MANUAL, 'utf8'));
-  let ok = 0;
+  const readNow = new Set();
   const lists = await Promise.all(SOURCES.map(async (s) => {
     try {
       const r = await fetch(s.url, { headers: { 'User-Agent': 'EventCalendarBot/1.0' }, signal: AbortSignal.timeout(20000) });
       const body = await r.text();
       if (!r.ok || !s.valid(body)) throw new Error(`HTTP ${r.status} or unexpected format`);
-      const events = s.parse(body); ok++;
+      const events = s.parse(body); readNow.add(s.name);
       console.log(`${s.url}: ${events.length} events`);
       return events;
     } catch (err) { // keep what we already knew from this source
@@ -155,9 +183,9 @@ async function main() {
       return old.events.filter((e) => e.id.startsWith(s.prefix));
     }
   }));
-  if (!ok) throw new Error('No source could be read; events.json left unchanged');
+  if (!readNow.size) throw new Error('No source could be read; events.json left unchanged');
   const events = merge([...lists, manual], today, old.events);
-  await writeFile(OUT, JSON.stringify({ checked: today, events }, null, 1) + '\n');
+  await writeFile(OUT, JSON.stringify({ sources: sourceDates(SOURCES.map((s) => s.name), readNow, old.sources, today), events }, null, 1) + '\n');
   console.log(`${events.length} upcoming events written`);
 }
 

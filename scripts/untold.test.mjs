@@ -22,6 +22,9 @@ test('the page shows both opportunities and warnings', () => {
 
 test('North and South always carry the word Cyprus, so nobody reads them as parts of Iran', () => {
   const page = readFileSync(new URL('../untold.html', import.meta.url), 'utf8');
-  for (const t of [JSON.stringify(items), page]) assert.doesNotMatch(t, /(?<!قبرس )(شمال|جنوب)/);
+  for (const t of [JSON.stringify(items), page]) {
+    assert.doesNotMatch(t, /(?<!قبرس )(شمال|جنوب)/);
+    assert.doesNotMatch(t, /جمهوری قبرس(?! \(قبرس جنوبی\))/);
+  }
   for (const i of items) assert.match(i.title + i.text[0], /قبرس/, i.id);
 });

@@ -26,5 +26,11 @@ test('North and South always carry the word Cyprus, so nobody reads them as part
     assert.doesNotMatch(t, /(?<!قبرس )(شمال|جنوب)/);
     assert.doesNotMatch(t, /جمهوری قبرس(?! \(قبرس جنوبی\))/);
   }
-  for (const i of items) assert.match(i.title + i.text[0], /قبرس/, i.id);
+  // Every item says which side it is about: in its label, and in its title or first paragraph.
+  const NORTH = 'قبرس شمالی', SOUTH = 'قبرس جنوبی';
+  for (const i of items) {
+    assert.ok([NORTH, SOUTH, `${NORTH} و ${SOUTH}`].includes(i.side), i.id);
+    for (const s of [NORTH, SOUTH]) if (i.side.includes(s)) assert.ok((i.title + i.text[0]).includes(s), `${i.id}: ${s}`);
+    assert.doesNotMatch(JSON.stringify([i.title, i.text, i.means, i.lists]), /(?<!جمهوری |جزیرهٔ )قبرس(?! (شمالی|جنوبی|ترک))/, i.id);
+  }
 });

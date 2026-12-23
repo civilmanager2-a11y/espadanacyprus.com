@@ -32,6 +32,7 @@
 .untold-card h3{margin:4px 0 6px;color:#fff;font-size:1.18rem;font-weight:800;line-height:1.8}
 .untold-card p{margin:0 0 8px}
 .untold-meta,.untold-src{color:#b0a898;font-size:.85rem}
+.untold-meta strong{color:#fff}
 .untold-meta b{margin-left:6px;padding:2px 12px;border:1px solid var(--c);border-radius:99px;color:#fff;font-weight:700}
 .untold-card .untold-means{padding:12px 16px;border-radius:10px;background:#221c18;color:#efe6d8}
 .untold-src a,.untold-fix a{color:#ffc857;text-decoration:underline}

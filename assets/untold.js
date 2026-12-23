@@ -12,7 +12,7 @@
   function el(tag, cls, txt) { var n = document.createElement(tag); if (cls) n.className = cls; if (txt) n.textContent = txt; return n; }
   function card(e) {
     var a = el('article', 'untold-card ' + (CLS[e.kind] || '')); a.id = e.id;
-    var top = el('p', 'untold-meta'); top.append(el('b', '', e.kind), ' ' + e.topic + ' · ' + day(e.date));
+    var top = el('p', 'untold-meta'); top.append(el('b', '', e.kind), ' ', el('strong', '', e.side), ' · ' + e.topic + ' · ' + day(e.date));
     a.append(top, el('h3', '', e.title));
     e.text.forEach(function (t) { a.append(el('p', '', t)); });
     (e.lists || []).forEach(function (l) { var u = el('ul'); l.items.forEach(function (t) { u.append(el('li', '', t)); }); a.append(el('h4', '', l.title), u); });

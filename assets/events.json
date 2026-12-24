@@ -2,26 +2,110 @@
  "sources": [
   {
    "name": "هتل‌های مریت",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "name": "هتل الکسوس",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "name": "هتل گرند سافایر",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "name": "هتل آرکین اسکله",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "name": "شهرداری فاماگوستا",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   }
  ],
  "events": [
+  {
+   "id": "sapphire-2026-12-24-sofi-via-murat-kan",
+   "start": "2026-12-24",
+   "kind": "کنسرت",
+   "title": "کنسرت",
+   "original": "Sofi Via & Murat Kan",
+   "venue": "هتل گرند سافایر، سالن Pera",
+   "city": "اسکله",
+   "source": "هتل گرند سافایر",
+   "url": "https://www.grandsapphireresort.com/en/page/event-calendar",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sapphire-2027-01-08-yahya",
+   "start": "2027-01-08",
+   "kind": "کنسرت",
+   "title": "کنسرت یحیی",
+   "original": "Yahya",
+   "venue": "هتل گرند سافایر، سالن Fogo",
+   "city": "اسکله",
+   "source": "هتل گرند سافایر",
+   "url": "https://www.grandsapphireresort.com/en/page/event-calendar",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sapphire-2027-01-15-yahya",
+   "start": "2027-01-15",
+   "kind": "کنسرت",
+   "title": "کنسرت یحیی",
+   "original": "Yahya",
+   "venue": "هتل گرند سافایر، سالن Fogo",
+   "city": "اسکله",
+   "source": "هتل گرند سافایر",
+   "url": "https://www.grandsapphireresort.com/en/page/event-calendar",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sapphire-2027-01-16-kirac",
+   "start": "2027-01-16",
+   "kind": "کنسرت",
+   "title": "کنسرت کیراچ",
+   "original": "Kıraç",
+   "venue": "هتل گرند سافایر، سالن Fogo",
+   "city": "اسکله",
+   "source": "هتل گرند سافایر",
+   "url": "https://www.grandsapphireresort.com/en/page/event-calendar",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sapphire-2027-01-22-aleyna",
+   "start": "2027-01-22",
+   "kind": "کنسرت",
+   "title": "کنسرت",
+   "original": "Aleyna",
+   "venue": "هتل گرند سافایر، سالن Fogo",
+   "city": "اسکله",
+   "source": "هتل گرند سافایر",
+   "url": "https://www.grandsapphireresort.com/en/page/event-calendar",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sapphire-2027-01-29-yahya",
+   "start": "2027-01-29",
+   "kind": "کنسرت",
+   "title": "کنسرت یحیی",
+   "original": "Yahya",
+   "venue": "هتل گرند سافایر، سالن Fogo",
+   "city": "اسکله",
+   "source": "هتل گرند سافایر",
+   "url": "https://www.grandsapphireresort.com/en/page/event-calendar",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sapphire-2027-01-30-burak-kut",
+   "start": "2027-01-30",
+   "kind": "کنسرت",
+   "title": "کنسرت",
+   "original": "Burak Kut",
+   "venue": "هتل گرند سافایر، سالن Fogo",
+   "city": "اسکله",
+   "source": "هتل گرند سافایر",
+   "url": "https://www.grandsapphireresort.com/en/page/event-calendar",
+   "added": "2026-12-24"
+  },
   {
    "id": "manual-lefkosa-new-year-2027",
    "start": "2026-12-22",

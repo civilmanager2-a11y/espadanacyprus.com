@@ -10,30 +10,18 @@
   },
   {
    "name": "هتل گرند سافایر",
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "name": "هتل آرکین اسکله",
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   {
    "name": "شهرداری فاماگوستا",
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   }
  ],
  "events": [
-  {
-   "id": "sapphire-2026-12-24-sofi-via-murat-kan",
-   "start": "2026-12-24",
-   "kind": "کنسرت",
-   "title": "کنسرت",
-   "original": "Sofi Via & Murat Kan",
-   "venue": "هتل گرند سافایر، سالن Pera",
-   "city": "اسکله",
-   "source": "هتل گرند سافایر",
-   "url": "https://www.grandsapphireresort.com/en/page/event-calendar",
-   "added": "2026-12-24"
-  },
   {
    "id": "sapphire-2027-01-08-yahya",
    "start": "2027-01-08",
@@ -119,19 +107,6 @@
    "detail": "کنسرت، کارگاه هنری، برنامهٔ کودکان و نمایش برف. سه‌شنبه تا جمعه از ساعت ۱۶، شنبه و یکشنبه از ساعت ۱۱. کنسرت فکری کارایل: شنبه ساعت ۲۰.",
    "source": "روزنامهٔ ینی‌دوزن",
    "url": "https://www.yeniduzen.com/ltbden-lefkosaya-alti-gunluk-yeni-yil-soleni-202971h.htm",
-   "added": "2026-12-22"
-  },
-  {
-   "id": "arkin-2026-12-24-christmas",
-   "start": "2026-12-24",
-   "kind": "جشن کریسمس",
-   "title": "برنامهٔ کریسمس",
-   "original": "Christmas",
-   "time": "12:00",
-   "venue": "هتل آرکین اسکله",
-   "city": "اسکله",
-   "source": "هتل آرکین اسکله",
-   "url": "https://www.thearkiniskele.com/event-details-registration/christmas",
    "added": "2026-12-22"
   },
   {

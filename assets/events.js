@@ -26,7 +26,7 @@
     var set = PHOTOS[e.city], own = /^assets\/img\//.test(e.image || ''), name = set && set[n % set.length],
       hotel = !own && HOTEL.filter(function (h) { return h[0].test(e.venue); })[0], who = !own && !hotel && ARTIST[plain(e.original)];
     if (!own && !hotel && !who && !name) return null;
-    var f = el('figure', who ? 'ev-photo ev-artist' : 'ev-photo'), i = el('img'), c = el('figcaption', '', own ? 'عکس: ' + (e.imageCredit || e.source) : hotel ? 'عکس هتل: ' + hotel[2] : who ? 'عکس آرشیوی: ' : 'عکس شهر: ' + PLACE[name]);
+    var f = el('figure', who ? 'ev-photo ev-artist' : 'ev-photo'), i = el('img'), c = el('figcaption', '', own ? 'عکس: ' + (e.imageCredit || e.source) : hotel ? 'نمای ' + hotel[2] : who ? 'عکس آرشیوی: ' : 'عکس شهر: ' + PLACE[name]);
     i.src = own ? e.image : 'assets/img/' + (hotel ? hotel[1] : who ? 'artists/' + who[0] : name) + '.jpg'; i.alt = who ? e.original : ''; i.loading = 'lazy'; i.decoding = 'async';
     if (who) c.append(link(who[1], who[4]), '، ', link(who[2], who[3]));
     if (who) { var bg = i.cloneNode(); bg.className = 'ev-blur'; bg.alt = ''; f.append(bg); }

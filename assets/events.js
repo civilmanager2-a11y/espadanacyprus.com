@@ -7,6 +7,8 @@
     'فاماگوستا': ['famagusta-old-town'], 'اسکله': ['iskele-church', 'karpaz-beach']
   };
   var PLACE = { 'kyrenia-harbour': 'بندر گیرنه', 'kyrenia-boat': 'گیرنه', 'bellapais-abbey': 'بلاپایس', 'nicosia-buyuk-han': 'بیوک‌هان، لفکوشا', 'famagusta-old-town': 'فاماگوستا', 'iskele-church': 'کلیسای تاریخی اسکله', 'karpaz-beach': 'ساحل کارپاز' };
+  // Hotel photos supplied by the owner (2026-12-26): every event at these hotels shows its own hotel.
+  var HOTEL = [[/آرکین/, 'arkin-iskele', 'هتل آرکین اسکله'], [/گرند سافایر/, 'grand-sapphire', 'هتل گرند سافایر، اسکله']];
   // Freely licensed artist photos (Wikimedia Commons, cropped): file, photographer, licence, licence link, source page.
   var ARTIST = {
     "buray": ["buray", "Vincent Vega", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0", "https://commons.wikimedia.org/wiki/File:Buray_2024_04.jpg"],
@@ -21,10 +23,11 @@
   var plain = function (s) { return (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').toLowerCase().trim(); };
   function link(txt, url) { var a = el('a', '', txt); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.dir = 'ltr'; return a; }
   function photo(e, n) {
-    var set = PHOTOS[e.city], own = /^assets\/img\//.test(e.image || ''), name = set && set[n % set.length], who = !own && ARTIST[plain(e.original)];
-    if (!own && !who && !name) return null;
-    var f = el('figure', who ? 'ev-photo ev-artist' : 'ev-photo'), i = el('img'), c = el('figcaption', '', own ? 'عکس: ' + (e.imageCredit || e.source) : who ? 'عکس آرشیوی: ' : 'عکس شهر: ' + PLACE[name]);
-    i.src = own ? e.image : 'assets/img/' + (who ? 'artists/' + who[0] : name) + '.jpg'; i.alt = who ? e.original : ''; i.loading = 'lazy'; i.decoding = 'async';
+    var set = PHOTOS[e.city], own = /^assets\/img\//.test(e.image || ''), name = set && set[n % set.length],
+      hotel = !own && HOTEL.filter(function (h) { return h[0].test(e.venue); })[0], who = !own && !hotel && ARTIST[plain(e.original)];
+    if (!own && !hotel && !who && !name) return null;
+    var f = el('figure', who ? 'ev-photo ev-artist' : 'ev-photo'), i = el('img'), c = el('figcaption', '', own ? 'عکس: ' + (e.imageCredit || e.source) : hotel ? 'نمای ' + hotel[2] : who ? 'عکس آرشیوی: ' : 'عکس شهر: ' + PLACE[name]);
+    i.src = own ? e.image : 'assets/img/' + (hotel ? hotel[1] : who ? 'artists/' + who[0] : name) + '.jpg'; i.alt = who ? e.original : ''; i.loading = 'lazy'; i.decoding = 'async';
     if (who) c.append(link(who[1], who[4]), '، ', link(who[2], who[3]));
     if (who) { var bg = i.cloneNode(); bg.className = 'ev-blur'; bg.alt = ''; f.append(bg); }
     f.append(i, c);

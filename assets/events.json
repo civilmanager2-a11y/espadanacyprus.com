@@ -2,23 +2,23 @@
  "sources": [
   {
    "name": "هتل‌های مریت",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "name": "هتل الکسوس",
-   "checked": "2026-12-24"
+   "checked": "2026-12-26"
   },
   {
    "name": "هتل گرند سافایر",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "name": "هتل آرکین اسکله",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   },
   {
    "name": "شهرداری فاماگوستا",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   }
  ],
  "events": [
@@ -122,32 +122,6 @@
    "detail": "هر روز تا ساعت ۲۰: موسیقی زنده، دی‌جی، رقص، گروه کر و غرفه‌ها. هدیهٔ بابانوئل به کودکان: شنبه و یکشنبه ساعت ۱۳:۳۰.",
    "source": "روزنامهٔ ینی‌دوزن",
    "url": "https://www.yeniduzen.com/girnede-yeni-yil-pazari-ve-carsi-indirim-soleni-hayat-buluyor-203027h.htm",
-   "added": "2026-12-22"
-  },
-  {
-   "id": "manual-iskele-christmas-2026",
-   "start": "2026-12-25",
-   "time": "09:55",
-   "kind": "جشن کریسمس",
-   "title": "شنای کریسمس و کمک به بیماران سرطانی",
-   "original": "Geleneksel Noel Kutlaması",
-   "venue": "ساحل عمومی اسکله، جلوی بوفهٔ Babutsa",
-   "city": "اسکله",
-   "detail": "برنامهٔ شهرداری اسکله و انجمن کمک به بیماران سرطانی: موسیقی، شنا در دریا، نوشیدنی گرم و کیک. کمک پیشنهادی دست‌کم ۲۰۰ لیر است و به انجمن می‌رسد.",
-   "source": "روزنامهٔ گینیک",
-   "url": "https://giynikgazetesi.com/geleneksel-noel-kutlamasi-25-aralikta-iskele-halk-plajinda-yapiliyor/",
-   "added": "2026-12-22"
-  },
-  {
-   "id": "sapphire-2026-12-25-umit-akdeniz",
-   "start": "2026-12-25",
-   "kind": "کنسرت",
-   "title": "کنسرت امیت آکدنیز",
-   "original": "UMIT AKDENIZ",
-   "venue": "هتل گرند سافایر، سالن Skyline",
-   "city": "اسکله",
-   "source": "هتل گرند سافایر",
-   "url": "https://www.grandsapphireresort.com/en/page/event-calendar",
    "added": "2026-12-22"
   },
   {

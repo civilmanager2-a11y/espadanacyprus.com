@@ -2,23 +2,23 @@
  "sources": [
   {
    "name": "هتل‌های مریت",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "name": "هتل الکسوس",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "name": "هتل گرند سافایر",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "name": "هتل آرکین اسکله",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "name": "شهرداری فاماگوستا",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  ],
  "events": [
@@ -93,36 +93,6 @@
    "source": "هتل گرند سافایر",
    "url": "https://www.grandsapphireresort.com/en/page/event-calendar",
    "added": "2026-12-24"
-  },
-  {
-   "id": "manual-lefkosa-new-year-2027",
-   "start": "2026-12-22",
-   "end": "2026-12-27",
-   "kind": "جشن سال نو",
-   "title": "سال نو در شهر",
-   "original": "Şehirde Yeni Yıl",
-   "venue": "محوطهٔ زهرا (Zahra)، پایین چتین‌کایا",
-   "city": "نیکوزیا",
-   "free": true,
-   "detail": "کنسرت، کارگاه هنری، برنامهٔ کودکان و نمایش برف. سه‌شنبه تا جمعه از ساعت ۱۶، شنبه و یکشنبه از ساعت ۱۱. کنسرت فکری کارایل: شنبه ساعت ۲۰.",
-   "source": "روزنامهٔ ینی‌دوزن",
-   "url": "https://www.yeniduzen.com/ltbden-lefkosaya-alti-gunluk-yeni-yil-soleni-202971h.htm",
-   "added": "2026-12-22"
-  },
-  {
-   "id": "manual-girne-new-year-market-2027",
-   "start": "2026-12-24",
-   "end": "2026-12-27",
-   "time": "10:00",
-   "kind": "بازار سال نو",
-   "title": "بازار سال نو در مرکز شهر",
-   "original": "Yeni Yıl Pazarı",
-   "venue": "میدان رمضان جمیل",
-   "city": "کیرنیا",
-   "detail": "هر روز تا ساعت ۲۰: موسیقی زنده، دی‌جی، رقص، گروه کر و غرفه‌ها. هدیهٔ بابانوئل به کودکان: شنبه و یکشنبه ساعت ۱۳:۳۰.",
-   "source": "روزنامهٔ ینی‌دوزن",
-   "url": "https://www.yeniduzen.com/girnede-yeni-yil-pazari-ve-carsi-indirim-soleni-hayat-buluyor-203027h.htm",
-   "added": "2026-12-22"
   },
   {
    "id": "elexus-2026-12-30-gokhan-tepe",

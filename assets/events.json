@@ -2,26 +2,38 @@
  "sources": [
   {
    "name": "هتل‌های مریت",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "name": "هتل الکسوس",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "name": "هتل گرند سافایر",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "name": "هتل آرکین اسکله",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   {
    "name": "شهرداری فاماگوستا",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   }
  ],
  "events": [
+  {
+   "id": "elexus-2027-01-30-edis",
+   "start": "2027-01-30",
+   "kind": "کنسرت",
+   "title": "کنسرت",
+   "original": "Edis",
+   "venue": "هتل الکسوس",
+   "city": "کیرنیا",
+   "source": "هتل الکسوس",
+   "url": "https://elexushotel.com.tr/tr/etkinlikler",
+   "added": "2026-12-29"
+  },
   {
    "id": "sapphire-2027-01-08-yahya",
    "start": "2027-01-08",

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://www.espadanacyprus.com/sitemap.xml
+Sitemap: https://www.espadanacyprus.com/sitemap-news.xml

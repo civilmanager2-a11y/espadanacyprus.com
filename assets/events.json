@@ -2,23 +2,23 @@
  "sources": [
   {
    "name": "هتل‌های مریت",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "name": "هتل الکسوس",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "name": "هتل گرند سافایر",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "name": "هتل آرکین اسکله",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   {
    "name": "شهرداری فاماگوستا",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   }
  ],
  "events": [
@@ -209,54 +209,6 @@
    "added": "2026-12-22"
   },
   {
-   "id": "merit-2026-12-31-buray",
-   "start": "2026-12-31",
-   "kind": "کنسرت",
-   "title": "کنسرت بورای",
-   "original": "Buray",
-   "venue": "هتل مریت پارک",
-   "city": "کیرنیا",
-   "source": "هتل‌های مریت",
-   "url": "https://www.merithotels.com/konserler",
-   "added": "2026-12-22"
-  },
-  {
-   "id": "merit-2026-12-31-kirac",
-   "start": "2026-12-31",
-   "kind": "کنسرت",
-   "title": "کنسرت کیراچ",
-   "original": "Kıraç",
-   "venue": "هتل مریت کریستال کوو",
-   "city": "کیرنیا",
-   "source": "هتل‌های مریت",
-   "url": "https://www.merithotels.com/konserler",
-   "added": "2026-12-22"
-  },
-  {
-   "id": "merit-2026-12-31-nukhet-duru",
-   "start": "2026-12-31",
-   "kind": "کنسرت",
-   "title": "کنسرت نوکهت دورو",
-   "original": "Nukhet Duru",
-   "venue": "هتل مریت لفکوشا",
-   "city": "نیکوزیا",
-   "source": "هتل‌های مریت",
-   "url": "https://www.merithotels.com/konserler",
-   "added": "2026-12-22"
-  },
-  {
-   "id": "merit-2026-12-31-serkan-kaya",
-   "start": "2026-12-31",
-   "kind": "کنسرت",
-   "title": "کنسرت سرکان کایا",
-   "original": "Serkan Kaya",
-   "venue": "هتل مریت رویال دایموند",
-   "city": "کیرنیا",
-   "source": "هتل‌های مریت",
-   "url": "https://www.merithotels.com/konserler",
-   "added": "2026-12-22"
-  },
-  {
    "id": "sapphire-2026-12-31-kenan-dogulu",
    "start": "2026-12-31",
    "kind": "کنسرت",
@@ -315,18 +267,6 @@
    "source": "هتل‌های کنکورد",
    "url": "https://concordehotels.com/tr/oteller/concorde-aria-hotel/ozel-teklifler/yilbasi-konserleri",
    "detail": "بخشی از بستهٔ اقامت سال نو هتل است. از ۱۲ سال به بالا.",
-   "added": "2026-12-22"
-  },
-  {
-   "id": "merit-2027-01-02-ziynet-sali",
-   "start": "2027-01-02",
-   "kind": "کنسرت",
-   "title": "کنسرت زینت سالی",
-   "original": "Ziynet Sali",
-   "venue": "هتل مریت رویال دایموند",
-   "city": "کیرنیا",
-   "source": "هتل‌های مریت",
-   "url": "https://www.merithotels.com/konserler",
    "added": "2026-12-22"
   },
   {
@@ -390,18 +330,6 @@
    "city": "اسکله",
    "source": "هتل آرکین اسکله",
    "url": "https://www.thearkiniskele.com/event-details-registration/yasar-ipek",
-   "added": "2026-12-22"
-  },
-  {
-   "id": "merit-2027-02-06-hakan-altun",
-   "start": "2027-02-06",
-   "kind": "کنسرت",
-   "title": "کنسرت هاکان آلتون",
-   "original": "HAKAN ALTUN",
-   "venue": "هتل مریت رویال دایموند",
-   "city": "کیرنیا",
-   "source": "هتل‌های مریت",
-   "url": "https://www.merithotels.com/konserler",
    "added": "2026-12-22"
   }
  ]

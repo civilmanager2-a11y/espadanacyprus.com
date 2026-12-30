@@ -78,5 +78,117 @@
   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Bogaz_Bay_-_panoramio.jpg",
   "taken": "Take"
+ },
+ "karpaz-beach": {
+  "alt": "ساحل طلایی کارپاز در قبرس شمالی",
+  "by": "Michal Klajban",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Golden_Beach,_Karpaz,_Northern_Cyprus.jpg",
+  "taken": "2019"
+ },
+ "neu-hospital": {
+  "alt": "بیمارستان دانشگاه خاور نزدیک در نیکوزیا، قبرس شمالی",
+  "by": "Orhanozkilic",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Yak%C4%B1n_Do%C4%9Fu_%C3%9Cniversitesi_Hastanesi.jpg",
+  "taken": "2012"
+ },
+ "neu-health": {
+  "alt": "دانشکدهٔ علوم سلامت دانشگاه خاور نزدیک در نیکوزیا، قبرس شمالی",
+  "by": "Orhanozkilic",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cyprus_Near_East_University_Faculty_of_Health_Sciences.jpg",
+  "taken": "2013"
+ },
+ "neu-theatre": {
+  "alt": "جشنوارهٔ تئاتر قبرس در دانشگاه خاور نزدیک، نیکوزیا، قبرس شمالی",
+  "by": "Seksen iki yüz kırk beş",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cyprus_Theater_Festival_in_Near_East_University.jpg",
+  "taken": "2013"
+ },
+ "famagusta-port": {
+  "alt": "بندر فاماگوستا در قبرس شمالی",
+  "by": "Gökhan Can",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Famagusta_port_2024.jpg",
+  "taken": "2024"
+ },
+ "guzelyurt-court": {
+  "alt": "سالن دادگاه گوزل‌یورت در قبرس شمالی",
+  "by": "ToprakM",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Courtroom_at_Morphou-G%C3%BCzelyurt.jpg",
+  "taken": "2024"
+ },
+ "guzelyurt-market": {
+  "alt": "میدان بازار سرپوشیدهٔ شهرداری گوزل‌یورت در قبرس شمالی",
+  "by": "ToprakM",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:G%C3%BCzelyurt_Belediyesi_Kapal%C4%B1_%C3%87ar%C5%9F%C4%B1_meydan.jpg",
+  "taken": "2023"
+ },
+ "guzelyurt-circle": {
+  "alt": "میدانی در شهر گوزل‌یورت در قبرس شمالی",
+  "by": "ToprakM",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:G%C3%BCzelyurt_%C3%A7ember.jpg",
+  "taken": "2025"
+ },
+ "university-bus": {
+  "alt": "اتوبوس دانشگاه در گوزل‌یورت، قبرس شمالی",
+  "by": "ToprakM",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:K%C4%B1br%C4%B1s_Sa%C4%9Fl%C4%B1k_ve_Toplum_Bilimleri_%C3%9Cniversitesi_otob%C3%BCs_2024.jpg",
+  "taken": "2024"
+ },
+ "girne-hospital": {
+  "alt": "بیمارستان دولتی گیرنه (کرنیا) در قبرس شمالی",
+  "by": "ToprakM",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dr._Ak%C3%A7i%C3%A7ek_Hastanesi.jpg",
+  "taken": "2024"
+ },
+ "nicosia-hospital": {
+  "alt": "بیمارستان دولتی نیکوزیا در قبرس شمالی",
+  "by": "Seksen iki yüz kırk beş",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nicosia_State_Hospital_north.jpg",
+  "taken": "2013"
+ },
+ "cakisdez-festival": {
+  "alt": "جشنوارهٔ زیتون چاکیسدز در روستای کالکانلی، قبرس شمالی",
+  "by": "ToprakM",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:11._Kalkanl%C4%B1_%C3%87akisdez_festivali.jpg",
+  "taken": "2024"
+ },
+ "karpaz-road": {
+  "alt": "جاده‌ای در شبه‌جزیرهٔ کارپاز، قبرس شمالی",
+  "by": "Michal Klajban",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_road_between_Yeni_Erenk%C3%B6y_and_Keleburnu,_Northern_Cyprus.jpg",
+  "taken": "2019"
+ },
+ "alagadi": {
+  "alt": "ساحل آلاگادی، زیستگاه لاک‌پشت‌ها در قبرس شمالی",
+  "by": "CAPTAIN RAJU",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Alagadi_Turtle_Beach_in_2020.01.jpg",
+  "taken": "2020"
  }
 }

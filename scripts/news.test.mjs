@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { build, load, TOPICS, SITE, words, jalali } from './build-news.mjs';
 const [data, photos] = load(), { items } = data, file = (p) => new URL('../' + p, import.meta.url);
-const all = (i) => [i.title, i.description, i.lead, ...i.text.map((t) => t.h || t), i.means, ...(i.facts || []).flat()].join(' \n ');
+const all = (i) => [i.title, i.description, i.lead, ...i.text.map((t) => t.h || t), i.means, i.clip?.fa || '', ...(i.facts || []).flat()].join(' \n ');
 const OFFICIAL = /(\.gov\.ct\.tr|\.gov\.nc\.tr|\.edu\.tr|\.gov\.tr|\.undp\.org|\.europa\.eu|(^|\.)un\.org|yodak\.gov\.ct\.tr)$/;
 const NEVER = /akol|northernland|101evler|haberkktc|kibrisyenigun|haberalkibrisli|t\.me|instagram|facebook/i;   // developers, listings, empty or sold domains, social posts
 
@@ -26,6 +26,12 @@ test('every news item has honest sources and a photo that may be used', () => {
     const p = photos[i.photo]; assert.ok(p && existsSync(file(`assets/news/${i.photo}.jpg`)), `${i.id}: photo`);
   }
   for (const [id, p] of Object.entries(photos)) assert.ok(p.by && p.alt && /^(CC BY|CC0|Public domain|با اجازهٔ)/.test(p.licence) && p.page.startsWith('https://'), id);
+});
+test('a cutting shows only a source that allows it, with its translation', () => {
+  for (const i of items.filter((x) => x.clip)) {
+    const s = i.sources[i.clip.source]; assert.ok(s?.date, `${i.id}: source of the cutting with its date`); assert.doesNotMatch(new URL(s.url).host, /(^|\.)(aa|iha|dha)\.com\.tr$|gundemkibris\.com$/, i.id);
+    assert.ok(i.clip.title && /[آ-ی]/.test(i.clip.fa) && i.clip.width > 900 && i.clip.height > 200, i.id); assert.ok(existsSync(file(`assets/news/clips/${i.id}.jpg`)), `${i.id}: assets/news/clips`);
+  }
 });
 test('North and South always carry the word Cyprus', () => {
   const N = 'قبرس شمالی', S = 'قبرس جنوبی';

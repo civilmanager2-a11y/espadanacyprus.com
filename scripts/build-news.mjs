@@ -74,6 +74,9 @@ export const card = (i, photos, tag = 'h2') => `<li class="nw">
         </li>`;
 const chips = (items, on) => `<nav class="nw-chips" aria-label="موضوع خبرها"><a href="/news/"${on === undefined ? ' aria-current="page"' : ''}>همهٔ خبرها</a>${Object.keys(TOPICS).filter((k) => items.some((i) => i.topic === k)).map((k) => `<a href="/news/topic/${k}.html"${on === k ? ' aria-current="page"' : ''}>${TOPICS[k][0]}</a>`).join('')}</nav>`;
 
+// The headline of the source as a newspaper cutting (made by clipping.mjs of the media workshop: no advertisement, no photo of the paper)
+const cutting = (i) => { if (!i.clip) return ''; const s = i.sources[i.clip.source]; return `<figure class="nw-clip"><a href="${esc(s.url)}" target="_blank" rel="noopener"><img src="/assets/news/clips/${i.id}.jpg" alt="${esc(`تیتر خبر در ${s.name}: ${i.clip.title}`)}" width="${i.clip.width}" height="${i.clip.height}" loading="lazy" decoding="async"></a>
+        <figcaption>ترجمهٔ تیتر: «${esc(i.clip.fa)}». بریدهٔ تیتر از <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>، ${jalali(day(s.date))}</figcaption></figure>`; };
 function article(i, items, photos) {
   const p = photos[i.photo], topic = TOPICS[i.topic][0], more = [...items.filter((x) => x.id !== i.id && x.topic === i.topic), ...items.filter((x) => x.id !== i.id && x.topic !== i.topic)].slice(0, 3);
   const ld = json({ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: i.title, description: i.description, inLanguage: 'fa', mainEntityOfPage: url(i), image: { '@type': 'ImageObject', url: `${SITE}/assets/news/${i.photo}.jpg`, width: 1200, height: 675, creditText: p.by, creator: { '@type': 'Person', name: p.by }, license: p.licenceUrl || p.page, acquireLicensePage: p.page, copyrightNotice: `${p.by} (${p.licence})` }, datePublished: i.published, dateModified: i.updated || i.published, articleSection: topic, author: org, publisher: org, isBasedOn: i.sources.map((s) => s.url) });
@@ -88,6 +91,7 @@ function article(i, items, photos) {
       <p class="nw-lead">${esc(i.lead)}</p>
       ${i.facts?.length ? `<dl class="nw-facts">${i.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
       ${i.text.map((s) => typeof s === 'string' ? `<p>${esc(s)}</p>` : `<h2>${esc(s.h)}</h2>`).join('\n      ')}
+      ${cutting(i)}
       <section class="nw-means"><h2>این خبر برای ایرانی‌ها یعنی چه؟</h2><p>${esc(i.means)}</p></section>
       <section class="nw-sources"><h2>منبع خبر</h2><ul>${i.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.date ? `، ${jalali(day(s.date))}` : ''}</li>`).join('')}</ul><p>متن و عکس اصلی هر خبر در صفحهٔ منبع است. این متن آگاهی عمومی است و مشاورهٔ حقوقی یا مالی نیست.</p></section>
       <aside class="nw-call"><p>پرسشی دربارهٔ ملک یا اقامت در قبرس شمالی دارید؟</p><p><a class="btn btn-primary" href="/contact.html">پرسیدن از اسپادانا</a> <a href="tel:+982182809833"><bdi>۰۲۱ ۸۲۸۰ ۹۸ ۳۳</bdi></a> <a href="https://t.me/ESPADANAcyprus" target="_blank" rel="noopener">کانال تلگرام</a></p></aside>

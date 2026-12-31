@@ -2,23 +2,23 @@
  "sources": [
   {
    "name": "هتل‌های مریت",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "name": "هتل الکسوس",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "name": "هتل گرند سافایر",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "name": "هتل آرکین اسکله",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   {
    "name": "شهرداری فاماگوستا",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   }
  ],
  "events": [
@@ -105,18 +105,6 @@
    "source": "هتل گرند سافایر",
    "url": "https://www.grandsapphireresort.com/en/page/event-calendar",
    "added": "2026-12-24"
-  },
-  {
-   "id": "elexus-2026-12-30-gokhan-tepe",
-   "start": "2026-12-30",
-   "kind": "کنسرت",
-   "title": "کنسرت گوکهان تپه",
-   "original": "Gökhan TEPE",
-   "venue": "هتل الکسوس",
-   "city": "کیرنیا",
-   "source": "هتل الکسوس",
-   "url": "https://elexushotel.com.tr/tr/etkinlikler",
-   "added": "2026-12-22"
   },
   {
    "id": "arkin-2026-12-31-candan-ercetin",

@@ -113,7 +113,14 @@
     }
    ],
    "published": "2026-12-31T11:00:00+03:30",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "clip": {
+    "source": 0,
+    "title": "Sağlık Bakanlığı: Salgın durumu yok, gerekli tedbirler alınıyor",
+    "fa": "وزارت بهداشت: وضعیت همه‌گیری وجود ندارد، تدابیر لازم در حال انجام است",
+    "width": 1800,
+    "height": 594
+   }
   },
   {
    "id": "weather-first-week-january-2027",
@@ -166,7 +173,14 @@
     }
    ],
    "published": "2026-12-31T11:00:00+03:30",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "clip": {
+    "source": 0,
+    "title": "Yeni yılın ilk haftasında yağış beklenmiyor",
+    "fa": "در هفتهٔ اول سال نو بارشی پیش‌بینی نمی‌شود",
+    "width": 1800,
+    "height": 588
+   }
   },
   {
    "id": "land-registry-fee-extension",
@@ -224,7 +238,14 @@
     }
    ],
    "published": "2026-12-31T02:40:00+03:30",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "clip": {
+    "source": 0,
+    "title": "Harç ve Ücretler Tüzüğü’nün uygulama süresi uzatılacak",
+    "fa": "مدت اجرای آیین‌نامهٔ عوارض و هزینه‌ها تمدید می‌شود",
+    "width": 1800,
+    "height": 586
+   }
   },
   {
    "id": "web-tapu-foreign-buyers",
@@ -278,7 +299,14 @@
     }
    ],
    "published": "2026-12-31T02:39:00+03:30",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "clip": {
+    "source": 1,
+    "title": "TAKBİS’in geliştirilmesine yönelik çalışmalar sürüyor",
+    "fa": "کار روی بهتر کردن سامانهٔ تاکبیس ادامه دارد",
+    "width": 1800,
+    "height": 586
+   }
   },
   {
    "id": "famagusta-new-year-2027",
@@ -329,7 +357,14 @@
     }
    ],
    "published": "2026-12-31T02:38:00+03:30",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "clip": {
+    "source": 1,
+    "title": "KKTC, yarın 2026’yı uğurlayıp 2027’yi karşılamaya hazırlanıyor",
+    "fa": "جمهوری ترک قبرس شمالی فردا ۲۰۲۶ را بدرقه می‌کند و به پیشواز ۲۰۲۷ می‌رود",
+    "width": 1800,
+    "height": 586
+   }
   },
   {
    "id": "emu-spring-2027-registration",
@@ -430,7 +465,14 @@
     }
    ],
    "published": "2026-12-31T02:36:00+03:30",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "clip": {
+    "source": 1,
+    "title": "UNDP, Gazimağusa Atıksu Arıtma Tesisi’ne güneş enerjisi santrali kurulması için ihaleye çıktı",
+    "fa": "یو‌ان‌دی‌پی برای نیروگاه خورشیدی تصفیه‌خانهٔ فاضلاب فاماگوستا مناقصه گذاشت",
+    "width": 1800,
+    "height": 694
+   }
   },
   {
    "id": "ercan-new-year-flights-2027",
@@ -475,7 +517,14 @@
     }
    ],
    "published": "2026-12-31T02:35:00+03:30",
-   "checked": "2026-12-31"
+   "checked": "2026-12-31",
+   "clip": {
+    "source": 0,
+    "title": "Ercan Havalimanı’nda 7 günde 802 uçak seferi gerçekleştirilecek",
+    "fa": "۸۰۲ پرواز در ۷ روز در فرودگاه ارجان",
+    "width": 1800,
+    "height": 586
+   }
   }
  ]
 }

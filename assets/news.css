@@ -32,3 +32,6 @@
 .nw-main a:focus-visible,.nw-chips a:focus-visible,.nw a:focus-visible{outline:2px solid #ffc857;outline-offset:3px}
 .nw-all{margin:24px 0 46px;text-align:center}
 .nw-h{margin:0 0 6px;color:#fff;font-size:1.7rem;font-weight:900;text-align:right}
+.nw-article .nw-clip{max-width:560px;margin:30px auto}
+.nw-article .nw-clip img{border-radius:2px;border:10px solid #fff;box-shadow:0 14px 30px rgba(0,0,0,.55);transform:rotate(-1.2deg)}
+.nw-article .nw-clip figcaption{margin-top:18px;text-align:center}

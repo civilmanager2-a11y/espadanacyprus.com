@@ -94,7 +94,7 @@ function article(i, items, photos) {
       ${cutting(i)}
       <section class="nw-means"><h2>این خبر برای ایرانی‌ها یعنی چه؟</h2><p>${esc(i.means)}</p></section>
       <section class="nw-sources"><h2>منبع خبر</h2><ul>${i.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.date ? `، ${jalali(day(s.date))}` : ''}</li>`).join('')}</ul><p>متن و عکس اصلی هر خبر در صفحهٔ منبع است. این متن آگاهی عمومی است و مشاورهٔ حقوقی یا مالی نیست.</p></section>
-      <aside class="nw-call"><p>پرسشی دربارهٔ ملک یا اقامت در قبرس شمالی دارید؟</p><p><a class="btn btn-primary" href="/contact.html">پرسیدن از اسپادانا</a> <a href="tel:+982182809833"><bdi>۰۲۱ ۸۲۸۰ ۹۸ ۳۳</bdi></a> <a href="https://t.me/ESPADANAcyprus" target="_blank" rel="noopener">کانال تلگرام</a></p></aside>
+      ${i.quiet ? '' : `<aside class="nw-call"><p>پرسشی دربارهٔ ملک یا اقامت در قبرس شمالی دارید؟</p><p><a class="btn btn-primary" href="/contact.html">پرسیدن از اسپادانا</a> <a href="tel:+982182809833"><bdi>۰۲۱ ۸۲۸۰ ۹۸ ۳۳</bdi></a> <a href="https://t.me/ESPADANAcyprus" target="_blank" rel="noopener">کانال تلگرام</a></p></aside>`}
       ${more.length ? `<section><h2>خبرهای دیگر</h2><ul class="nw-list">${more.map((x) => card(x, photos, 'h3')).join('')}</ul></section>` : ''}
     </article></main>` });
 }

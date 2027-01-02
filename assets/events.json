@@ -2,7 +2,7 @@
  "sources": [
   {
    "name": "هتل‌های مریت",
-   "checked": "2026-12-31"
+   "checked": "2027-01-02"
   },
   {
    "name": "هتل الکسوس",
@@ -10,15 +10,15 @@
   },
   {
    "name": "هتل گرند سافایر",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "name": "هتل آرکین اسکله",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "name": "شهرداری فاماگوستا",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   }
  ],
  "events": [
@@ -105,18 +105,6 @@
    "source": "هتل گرند سافایر",
    "url": "https://www.grandsapphireresort.com/en/page/event-calendar",
    "added": "2026-12-24"
-  },
-  {
-   "id": "sapphire-2027-01-01-selcuk-balci",
-   "start": "2027-01-01",
-   "kind": "کنسرت",
-   "title": "کنسرت سلچوک بالجی",
-   "original": "Selçuk Balcı",
-   "venue": "هتل گرند سافایر، سالن Fogo",
-   "city": "اسکله",
-   "source": "هتل گرند سافایر",
-   "url": "https://www.grandsapphireresort.com/en/page/event-calendar",
-   "added": "2026-12-22"
   },
   {
    "id": "elexus-2027-01-02-ferhat-gocer",

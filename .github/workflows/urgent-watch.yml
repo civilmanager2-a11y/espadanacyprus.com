@@ -2,7 +2,7 @@ name: Urgent watch
 # Looks at official pages for new warnings for people in Iran. A find becomes a prerelease "urgent-…", which starts the check and the writing.
 on:
   schedule:
-    - cron: '17 */3 * * *' # every three hours (owner, 2027-01-02)
+    - cron: '17 * * * *' # one look every three hours (owner, 2027-01-02); asked every hour, because GitHub skips hours
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,6 +20,10 @@ jobs:
           node-version: 22
       - run: |
           gh release view watch-state >/dev/null 2>&1 || gh release create watch-state --prerelease --title "watch state" --notes "What the watch has already seen."
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            last=$(gh release view watch-state --json assets --jq '[.assets[].updatedAt] | max // ""')
+            if [ -n "$last" ] && [ $(( $(date +%s) - $(date -d "$last" +%s) )) -lt 9000 ]; then echo "last look $last, not due yet"; exit 0; fi
+          fi
           gh release download watch-state -p state.json || echo "first look"
           node scripts/urgent-watch.mjs state.json hit.md
           if [ -f hit.md ]; then

@@ -22,3 +22,10 @@ test('the first look is silent, the second finds only what is new', () => {
 });
 test('never more than five calls a day', () => assert.equal(step({ sources: ['s'], fired: [3, 6, 9, 12, 15].map((h) => now - h * 36e5) }, [{ source: 's', list: [{ id: 'n', title: 'n', url: 'u' }] }], now).hit.length, 0));
 test('atom links are read', () => assert.equal(items('<entry><title>T</title><link rel="alternate" href="https://a.b/c"/><updated>2027-01-01T00:00:00Z</updated></entry>')[0].url, 'https://a.b/c'));
+test('a notice to leave an area in Iran is found, one elsewhere is not', () => {
+  assert.equal(src('BBC World').find(rss('Residents of Tehran district told to evacuate'), now).length, 1);
+  assert.equal(src('BBC World').find(rss('Residents of southern Lebanon told to evacuate'), now).length, 0);
+  assert.equal(src('BBC World').find(rss('Iran talks end without a deal'), now).length, 0);
+  const tg = (t) => `<div data-post="idfofficial/7"><div class="tgme_widget_message_text js" dir="auto">${t}</div><time datetime="2027-01-02T05:00:00+00:00"></time></div>`, f = src('IDF channel (hint only, never quoted)').find;
+  assert.deepEqual(f(tg('Warning to residents of Tehran: evacuate the area'), now).map((i) => i.url), ['https://t.me/idfofficial/7']); assert.equal(f(tg('Missiles launched from Iran'), now).length, 0);
+});
